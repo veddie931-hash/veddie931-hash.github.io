@@ -1,0 +1,13 @@
+title: Gabriel Batista de Lima Araújo
+description: Engenharia Civil · Universidade Estadual de Campinas
+lang: pt-BR
+url: https://veddie931-hash.github.io
+baseurl: ""
+markdown: kramdown
+kramdown:
+  math_engine: null
+exclude:
+  - README.md
+  - GUIA.md
+  - Gemfile
+  - Gemfile.lock

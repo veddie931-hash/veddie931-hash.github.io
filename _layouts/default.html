@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="{{ page.lang | default: site.lang }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="{{ site.description | escape }}">
+  <title>{{ page.title | escape }} · {{ site.title | escape }}</title>
+  <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}">
+  <script>window.MathJax = {tex:{inlineMath:[['\\(','\\)']],displayMath:[['$$','$$'],['\\[','\\]']]},options:{skipHtmlTags:['script','noscript','style','textarea','pre','code']}};</script>
+  <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script>
+</head>
+<body>
+  <a class="skip" href="#conteudo">{% if page.lang == 'en' %}Skip to content{% else %}Ir para o conteúdo{% endif %}</a>
+  <header class="site-header">
+    <div class="frame nav-row">
+      <a class="monogram" href="{{ '/' | relative_url }}" aria-label="Página inicial">GA<span>.</span></a>
+      <nav aria-label="Navegação principal">
+        <a href="{{ '/' | relative_url }}#formacao">Formação</a>
+        <a href="{{ '/' | relative_url }}#pesquisa">Pesquisa</a>
+        <a href="{{ '/' | relative_url }}#experiencia">Experiência</a>
+        <a href="{{ '/' | relative_url }}#projetos">Projetos</a>
+        <a href="{{ '/notas/' | relative_url }}">Notas técnicas</a>
+      </nav>
+      {% if page.lang == 'en' %}<a class="language" href="{{ '/' | relative_url }}" hreflang="pt-BR">PT</a>{% else %}<a class="language" href="{{ '/en/' | relative_url }}" hreflang="en">EN</a>{% endif %}
+    </div>
+  </header>
+  <div class="frame page-grid">
+    <aside class="profile" aria-label="Informações acadêmicas">
+      <div class="profile-rule"></div>
+      <p class="kicker">{% if page.lang == 'en' %}Personal website{% else %}Página pessoal{% endif %}</p>
+      <p class="profile-name">Gabriel Batista<br>de Lima Araújo</p>
+      <p class="muted">{% if page.lang == 'en' %}Civil Engineering undergraduate{% else %}Graduando em Engenharia Civil{% endif %}<br>UNICAMP · Campinas, SP</p>
+      <div class="profile-links">
+        <a href="https://lattes.cnpq.br/8862434046998188">Currículo Lattes <span>↗</span></a>
+        <a href="https://www.linkedin.com/in/gabriel-batista-de-lima-ara%C3%BAjo-8a7aa2262/">LinkedIn <span>↗</span></a>
+        <a href="https://github.com/veddie931-hash">GitHub <span>↗</span></a>
+      </div>
+      <div class="aside-note">{% if page.lang == 'en' %}Structural engineering<br>Geotechnics and foundations<br>Computational methods{% else %}Engenharia de estruturas<br>Geotecnia e fundações<br>Métodos computacionais{% endif %}</div>
+    </aside>
+    <main id="conteudo" class="content">{{ content }}</main>
+  </div>
+  <footer class="frame footer"><span>Gabriel Batista de Lima Araújo</span><span>{% if page.lang == 'en' %}Personal website · Does not represent UNICAMP or GEBASE.{% else %}Página pessoal · Não representa institucionalmente a UNICAMP ou a GEBASE.{% endif %}</span></footer>
+</body>
+</html>
