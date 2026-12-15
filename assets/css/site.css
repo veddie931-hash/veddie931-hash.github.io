@@ -52,3 +52,14 @@ body.cv-page{background:#fff!important;color:#222!important;font:10pt/1.32 Arial
 @media(max-width:900px){.home-intro.home-hero{padding:26px 23px;min-height:330px}.home-hero:before{background:linear-gradient(90deg,#26372e 0%,rgba(38,55,46,.94) 42%,rgba(38,55,46,.42) 100%)}}
 @media(max-width:650px){.home-intro.home-hero{padding:23px 20px 120px;min-height:0;margin-bottom:25px}.hero-landscape{background-position:center bottom;background-size:100% auto;opacity:1}.home-hero:before{background:linear-gradient(180deg,#26372e 0%,#26372e 57%,rgba(38,55,46,.8) 74%,rgba(38,55,46,.05) 100%)}.content .home-hero h1{font-size:34px}.home-hero .lead{font-size:17px}.home-hero .home-actions{gap:7px}.home-hero .btn{font-size:12px}}
 @media print{.home-intro.home-hero{background:#fff;color:#222;padding:0;min-height:0;border:0}.hero-landscape,.home-hero:before,.home-hero .home-actions{display:none}.content .home-hero h1,.home-hero .lead,.home-hero .overline,.hero-copy>p:not(.overline):not(.lead){color:#222}}
+
+/* V3: render the original artwork at its native proportions without overlays. */
+.home-intro.home-hero{display:grid;grid-template-columns:minmax(0,1fr);gap:0;padding:0;min-height:0;max-width:none;isolation:auto;overflow:hidden;background:#293a30;border-bottom:3px solid #9b8160}
+.home-hero:before{display:none;content:none}
+.home-hero .hero-copy{position:relative;max-width:760px;padding:32px 34px 24px}
+.home-hero .hero-landscape{position:static;z-index:auto;inset:auto;display:flex;justify-content:center;align-items:center;background:#293a30;margin:0;opacity:1;overflow:hidden;line-height:0;padding:0 24px 20px}
+.home-hero .hero-landscape img{display:block;width:100%;max-width:650px;height:auto;aspect-ratio:650/217;object-fit:contain;filter:none;opacity:1;image-rendering:auto}
+.home-hero .home-actions{margin:18px 0 0}
+@media(max-width:900px){.home-intro.home-hero{padding:0;min-height:0}.home-hero .hero-copy{padding:26px 24px 20px}}
+@media(max-width:650px){.home-intro.home-hero{padding:0;min-height:0}.home-hero .hero-copy{padding:23px 20px 18px}.home-hero .hero-landscape{padding:0 12px 12px}.home-hero .hero-landscape img{width:100%;height:auto;min-height:0}.home-hero .home-actions{gap:8px}}
+@media print{.home-intro.home-hero{display:block;background:#fff!important;border:0}.home-hero .hero-copy{padding:0}.home-hero .hero-landscape{display:none}}
