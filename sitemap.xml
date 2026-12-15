@@ -4,6 +4,6 @@ permalink: /sitemap.xml
 ---
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-{% assign pages = site.pages | sort: "url" %}{% for p in pages %}{% if p.url contains '.xml' or p.url contains '.txt' or p.url contains '.css' or p.url contains '.js' or p.url contains '404' or p.sitemap == false %}{% else %}{% if p.layout == 'default' %}<url><loc>{{ p.url | absolute_url | xml_escape }}</loc></url>
-{% endif %}{% endif %}{% endfor %}
+{% assign ordered = site.pages | sort: 'url' %}{% for p in ordered %}{% if p.layout == 'default' and p.sitemap != false and p.url != '/404.html' %}
+  <url><loc>{{ p.url | absolute_url | xml_escape }}</loc></url>{% endif %}{% endfor %}
 </urlset>
