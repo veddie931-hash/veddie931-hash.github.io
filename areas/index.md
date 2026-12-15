@@ -32,7 +32,7 @@ Experiência de estágio em apoio à análise de fundações e contenções, int
 
 Desenvolvimento de planilhas integradas, automação de verificações e rotinas de cálculo. Organização de dados de entrada, processamento matricial, visualização de resultados e documentação técnica.
 
-<div class="tags"><span>Excel</span><span>Google Sheets</span><span>AutoCAD</span><span>SMath</span><span>HP Prime</span><span>GitHub</span><span>LaTeX</span></div>
+<div class="tags"><span>Excel</span><span>Google Sheets</span><span>AutoCAD</span><span>SMath</span><span>GitHub</span><span>LaTeX</span></div>
 
 ## Dados, logística e operações
 {: #dados}

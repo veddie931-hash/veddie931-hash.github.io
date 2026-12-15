@@ -16,14 +16,6 @@ lang: pt-BR
 
 <div class="project"><span class="eyebrow">Desenvolvimento computacional · 2026</span><h3>Método dos deslocamentos</h3><p>Rotinas de análise de pórticos planos com definição de nós, barras, vínculos e carregamentos, montagem de matrizes de rigidez, cálculo de deslocamentos e recuperação de esforços e reações.</p><div class="tags"><span>Métodos matriciais</span><span>Equilíbrio</span><span>Diagramas N, V, M</span></div><a href="{{ '/notas/analise-matricial/' | relative_url }}">Ler formulação técnica →</a></div>
 
-### Programa de análise estrutural em HP Prime
-
-A implementação R19 organiza a resolução em três módulos: método da rigidez direta, verificação de consistência e estabilidade. A entrada contempla coordenadas nodais, barras, carregamentos, molas, deslocamentos prescritos, variações térmicas e rótulas de extremidade. Os resultados incluem matrizes, deslocamentos, reações, esforços e visualização de diagramas.
-
-Na análise de estabilidade, o programa utiliza a convenção \(\mathbf K_t=\mathbf K_e-P\mathbf K_g\) e contempla uma rotina matricial independente e outra associada ao modelo estrutural. A interface permite inspeção dos graus de liberdade e das matrizes intermediárias. Trata-se de uma implementação acadêmica para estudo e conferência de cálculos; sua validação deve ser realizada caso a caso.
-
-[Formulação matricial](/disciplinas/cv715/) · [Estabilidade elástica](/notas/estabilidade-elastica/).
-
 ## Automação de verificações de fundações
 {: #fundacoes}
 
@@ -32,7 +24,7 @@ Na análise de estabilidade, o programa utiliza a convenção \(\mathbf K_t=\mat
 ## Rotinas de cálculo estrutural
 {: #rotinas}
 
-Estudos computacionais em calculadora HP Prime e planilhas para análise estrutural, concreto armado e concreto protendido, com organização de entradas, etapas de cálculo e resultados.
+Estudos computacionais em análise estrutural, concreto armado e concreto protendido, com ênfase na formulação matemática e na verificação dos resultados.
 
 ## Análise espacial e roteirização
 
