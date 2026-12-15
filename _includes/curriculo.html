@@ -24,7 +24,7 @@
 {% for e in cv.projects %}<div class="cv-entry cv-project"><h3><a href="{{ e.url }}">{{ e.title | escape }}</a></h3><p>{{ e.description | escape }}</p></div>{% endfor %}</section>
 <section class="cv-section"><h2>Competências técnicas</h2>
 <p>{{ cv.skills | join: " · " | escape }}</p></section>
-{% unless page.compact %}<section class="cv-section"><h2>Formação complementar</h2>
-{% for e in cv.certificates %}<div class="cv-entry cv-cert"><h3>{{ e.title | escape }}</h3><p>{{ e.institution | escape }}{% if e.period %} · {{ e.period | escape }}{% endif %}{% if e.hours %} · {{ e.hours }} h{% endif %}</p></div>{% endfor %}</section>{% endunless %}
+<section class="cv-section"><h2>{% if page.compact %}Cursos selecionados{% else %}Formação complementar{% endif %}</h2>
+{% assign certs = cv.certificates %}{% if page.compact %}{% assign certs = cv.certificates | where: "type", "Curso" %}{% endif %}{% for e in certs %}<div class="cv-entry cv-cert"><h3>{{ e.title | escape }}</h3><p>{{ e.institution | escape }}{% if e.period %} · {{ e.period | escape }}{% endif %}{% if e.hours %} · {{ e.hours }} h{% endif %}</p></div>{% endfor %}</section>
 <p class="cv-site-link"><a href="/certificacoes/">Certificações e eventos</a> · <a href="/projetos/">Projetos técnicos</a></p>
 </article>
