@@ -83,6 +83,22 @@
   ],
   "certificates": [
     {
+      "id": "C11",
+      "title": "Curso básico de projetos estruturais utilizando o TQS",
+      "institution": "Capacita Crea-MG",
+      "hours": 12,
+      "type": "Curso",
+      "featured": true
+    },
+    {
+      "id": "C10",
+      "title": "Análise estrutural de sistemas aporticados em estruturas metálicas",
+      "institution": "Capacita Crea-MG",
+      "hours": 12,
+      "type": "Curso",
+      "featured": true
+    },
+    {
       "id": "C05",
       "title": "Minicurso — Geobrugg",
       "institution": "27ª Semana de Engenharia Civil — UNICAMP",
