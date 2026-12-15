@@ -9,7 +9,7 @@ lang: en
 
 # Gabriel Batista de Lima Araújo
 
-<p class="lead">Engineering, technical analysis and computational solutions.</p>
+<p class="lead">Structural engineering, research and computational methods.</p>
 
 Civil Engineering undergraduate at the University of Campinas (UNICAMP), with experience in geotechnical and foundation engineering projects, undergraduate research and the development of computational tools for engineering.
 
@@ -37,11 +37,11 @@ Structural engineering, geotechnics and foundations, computational methods, engi
 
 ## Explore the portfolio
 
-The detailed portfolio pages are in Portuguese.
+The engineering notebook contains technical explanations, mathematical derivations and worked examples in Portuguese.
 
 <div class="tiles">
-<a class="tile" href="{{ '/projetos/' | relative_url }}"><span class="eyebrow">Technical portfolio</span><h3>Projects</h3><p>Engineering studies and computational development.</p><span class="more">Explorar →</span></a>
-<a class="tile" href="{{ '/pesquisa/' | relative_url }}"><span class="eyebrow">Research</span><h3>Undergraduate research</h3><p>Spatial analysis and logistics.</p><span class="more">Explorar →</span></a>
-<a class="tile" href="{{ '/notas/' | relative_url }}"><span class="eyebrow">Technical notes</span><h3>Engineering methods</h3><p>Matrix structural analysis.</p><span class="more">Explorar →</span></a>
-<a class="tile" href="{{ '/certificacoes/' | relative_url }}"><span class="eyebrow">Education</span><h3>Courses and events</h3><p>Academic activities and conferences.</p><span class="more">Explorar →</span></a>
+<a class="tile" href="{{ '/projetos/' | relative_url }}"><span class="eyebrow">Technical portfolio</span><h3>Projects</h3><p>Engineering studies and computational development.</p><span class="more">Read more →</span></a>
+<a class="tile" href="{{ '/pesquisa/' | relative_url }}"><span class="eyebrow">Research</span><h3>Undergraduate research</h3><p>Spatial analysis and logistics.</p><span class="more">Read more →</span></a>
+<a class="tile" href="{{ '/notas/' | relative_url }}"><span class="eyebrow">Technical notes</span><h3>Engineering methods</h3><p>Matrix structural analysis.</p><span class="more">Read more →</span></a>
+<a class="tile" href="{{ '/certificacoes/' | relative_url }}"><span class="eyebrow">Education</span><h3>Courses and events</h3><p>Academic activities and conferences.</p><span class="more">Read more →</span></a>
 </div>

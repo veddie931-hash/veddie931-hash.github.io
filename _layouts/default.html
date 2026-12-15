@@ -11,13 +11,13 @@
 <body>
 <a class="skip" href="#conteudo">Ir para o conteúdo / Skip to content</a>
 <header class="site-header"><div class="frame nav-row">
-<a class="brand" href="{{ '/' | relative_url }}" aria-label="Início">GA<span>.</span><small>GABRIEL ARAÚJO</small></a>
-<nav aria-label="Navegação principal">{% assign navitems = 'Início|/,Áreas|/areas/,Projetos|/projetos/,Pesquisa|/pesquisa/,Certificações|/certificacoes/,Notas técnicas|/notas/,Currículo|/curriculo/,Contato|/contato/' | split: ',' %}{% for item in navitems %}{% assign pair = item | split: '|' %}<a href="{{ pair[1] | relative_url }}"{% if page.url == pair[1] %} aria-current="page"{% endif %}>{{ pair[0] }}</a>{% endfor %}</nav>
+<a class="brand" href="{{ '/' | relative_url }}">Gabriel Araújo</a>
+<nav aria-label="Navegação principal">{% assign navitems = 'Início|/,Caderno|/notas/,Pesquisa|/pesquisa/,Projetos|/projetos/,Áreas|/areas/,Certificações|/certificacoes/,Currículo|/curriculo/,Contato|/contato/' | split: ',' %}{% for item in navitems %}{% assign pair = item | split: '|' %}<a href="{{ pair[1] | relative_url }}"{% if page.url == pair[1] %} aria-current="page"{% endif %}>{{ pair[0] }}</a>{% endfor %}</nav>
 {% if page.lang == 'en' %}<a class="language" href="{{ '/' | relative_url }}" hreflang="pt-BR">PT</a>{% else %}<a class="language" href="{{ '/en/' | relative_url }}" hreflang="en">EN</a>{% endif %}
 </div></header>
 <div class="frame page-grid">
-<aside class="profile"><div class="profile-rule"></div><p class="kicker">PORTFÓLIO</p><p class="profile-name">Gabriel Batista<br>de Lima Araújo</p><p class="muted">{% if page.lang == 'en' %}Civil Engineering undergraduate{% else %}Graduando em Engenharia Civil{% endif %}<br>UNICAMP · Campinas, SP</p><div class="profile-links"><a href="https://lattes.cnpq.br/8862434046998188">Currículo Lattes <span>↗</span></a><a href="https://www.linkedin.com/in/gabriel-batista-de-lima-ara%C3%BAjo-8a7aa2262/">LinkedIn <span>↗</span></a><a href="https://github.com/veddie931-hash">GitHub <span>↗</span></a></div><p class="muted">{% if page.lang == 'en' %}Structures · Geotechnics<br>Computational methods{% else %}Estruturas · Geotecnia<br>Métodos computacionais{% endif %}</p></aside>
-<main id="conteudo" class="content">{{ content }}</main>
+<aside class="profile"><div class="profile-rule"></div><p class="kicker">Engenharia Civil</p><p class="profile-name">Gabriel Batista<br>de Lima Araújo</p><p class="muted">{% if page.lang == 'en' %}Civil Engineering undergraduate{% else %}Graduando em Engenharia Civil{% endif %}<br>UNICAMP · Campinas, SP</p><div class="profile-links"><a href="https://lattes.cnpq.br/8862434046998188">Currículo Lattes <span>↗</span></a><a href="https://www.linkedin.com/in/gabriel-batista-de-lima-ara%C3%BAjo-8a7aa2262/">LinkedIn <span>↗</span></a><a href="https://github.com/veddie931-hash">GitHub <span>↗</span></a></div><p class="muted">{% if page.lang == 'en' %}Structures · Geotechnics<br>Computational methods{% else %}Estruturas · Geotecnia<br>Métodos computacionais{% endif %}</p></aside>
+<main id="conteudo" class="content{% if page.note %} note-content{% endif %}">{{ content }}</main>
 </div>
 <footer class="frame footer"><span>© {{ 'now' | date: '%Y' }} Gabriel Batista de Lima Araújo</span><a href="{{ '/contato/' | relative_url }}">Contato</a><a href="{{ '/curriculo/' | relative_url }}">Currículo</a></footer>
 </body></html>

@@ -18,7 +18,7 @@ Formação em engenharia civil e experiência na interface entre análise técni
 
 Estudos de análise de estruturas reticuladas, método dos deslocamentos, concreto armado e protendido, estruturas de pontes e formulações matriciais. Desenvolvimento de rotinas para cálculo de deslocamentos, esforços internos e reações de apoio.
 
-[Explorar estudos estruturais]({{ '/projetos/#estrutural' | relative_url }}) · [Formulação matricial]({{ '/notas/analise-matricial/' | relative_url }})
+[Caderno de engenharia]({{ '/notas/' | relative_url }}) · [Explorar estudos estruturais]({{ '/projetos/#estrutural' | relative_url }}) · [Formulação matricial]({{ '/notas/analise-matricial/' | relative_url }})
 
 ## Geotecnia e fundações
 {: #geotecnia}

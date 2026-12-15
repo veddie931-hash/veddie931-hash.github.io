@@ -9,7 +9,7 @@ lang: pt-BR
 
 # Projetos e desenvolvimentos
 
-Estudos, ferramentas e trabalhos que relacionam conceitos de engenharia a aplicações computacionais e problemas de projeto.
+Projetos acadêmicos, estudos e desenvolvimentos computacionais. As formulações e exemplos matemáticos estão reunidos no [caderno de engenharia](/notas/).
 
 ## Análise matricial de estruturas planas
 {: #estrutural}

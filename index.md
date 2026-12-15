@@ -5,37 +5,34 @@ permalink: /
 lang: pt-BR
 ---
 
-<section class="hero">
-<p class="kicker">Engenharia civil · Pesquisa aplicada · Tecnologia</p>
-<h1>Gabriel Batista de Lima Araújo</h1>
-<p class="lead">Engenharia, análise técnica e soluções computacionais.</p>
-<p>Graduando em Engenharia Civil pela UNICAMP, com experiência em projetos geotécnicos e de fundações, pesquisa científica e desenvolvimento de ferramentas para análise e automação de processos.</p>
-<div class="actions"><a class="btn" href="{{ '/projetos/' | relative_url }}">Explorar projetos <span>→</span></a><a class="btn alt" href="{{ '/curriculo/' | relative_url }}">Ver currículo</a></div>
-<div class="facts"><div><strong>UNICAMP</strong><span>Engenharia Civil</span></div><div><strong>GEBASE</strong><span>Projetos e geotecnia</span></div><div><strong>PIBIC/CNPq</strong><span>Pesquisa · 2025–2026</span></div></div>
-</section>
+<p class="kicker">Campinas, São Paulo · Engenharia Civil</p>
 
-## Áreas de atuação
-<div class="tiles">
-<a class="tile" href="{{ '/areas/#estruturas' | relative_url }}"><span class="eyebrow">01 · Engenharia</span><h3>Estruturas</h3><p>Análise estrutural, sistemas reticulados, concreto e métodos matriciais.</p><span class="more">Explorar →</span></a>
-<a class="tile" href="{{ '/areas/#geotecnia' | relative_url }}"><span class="eyebrow">02 · Engenharia</span><h3>Geotecnia e fundações</h3><p>Interpretação de sondagens, capacidade de estacas e avaliações técnicas.</p><span class="more">Explorar →</span></a>
-<a class="tile" href="{{ '/areas/#computacao' | relative_url }}"><span class="eyebrow">03 · Tecnologia</span><h3>Computação aplicada</h3><p>Automação de cálculos, modelagem, planilhas e desenvolvimento de ferramentas.</p><span class="more">Explorar →</span></a>
-<a class="tile" href="{{ '/areas/#dados' | relative_url }}"><span class="eyebrow">04 · Análise</span><h3>Dados e operações</h3><p>Raciocínio quantitativo, logística, planejamento e organização de processos.</p><span class="more">Explorar →</span></a>
-</div>
+# Gabriel Batista de Lima Araújo
 
-## Projetos em destaque
-<div class="tiles">
-<a class="tile" href="{{ '/projetos/#estrutural' | relative_url }}"><span class="eyebrow">Modelagem</span><h3>Análise matricial de estruturas</h3><p>Implementação de rotinas para deslocamentos, reações e diagramas de esforços.</p><span class="more">Explorar →</span></a>
-<a class="tile" href="{{ '/projetos/#fundacoes' | relative_url }}"><span class="eyebrow">Automação</span><h3>Verificações geotécnicas</h3><p>Integração de dados de sondagens, combinações de carga e verificações de capacidade.</p><span class="more">Explorar →</span></a>
-<a class="tile" href="{{ '/pesquisa/' | relative_url }}"><span class="eyebrow">Pesquisa científica</span><h3>Roteirização e análise espacial</h3><p>Iniciação científica PIBIC/CNPq aplicada ao risco de roubo de cargas.</p><span class="more">Explorar →</span></a>
-<a class="tile" href="{{ '/projetos/#academicos' | relative_url }}"><span class="eyebrow">Infraestrutura</span><h3>Estudos de engenharia</h3><p>Projetos acadêmicos de pontes, pavimentação, portos e gestão de resíduos.</p><span class="more">Explorar →</span></a>
-</div>
+<p class="lead">Engenharia de estruturas, pesquisa e métodos computacionais.</p>
+
+Sou graduando em Engenharia Civil na Universidade Estadual de Campinas (UNICAMP). Meu interesse principal é compreender o comportamento das estruturas, desde a formulação mecânica até a implementação numérica e a aplicação em projetos. Trabalho também com geotecnia e fundações e desenvolvi iniciação científica na área de análise espacial e logística.
+
+Gosto de estudar, organizar o conhecimento e transformar formulações teóricas em ferramentas de cálculo. Este site reúne parte dessa trajetória, com notas de estudo, exemplos resolvidos, pesquisa e projetos.
+
+<div class="actions"><a class="btn" href="{{ '/notas/' | relative_url }}">Caderno de engenharia →</a><a class="btn alt" href="{{ '/curriculo/' | relative_url }}">Currículo</a></div>
+
+<section class="feature"><p class="kicker">Estudos de engenharia</p><div class="feature-grid"><div><h2>Da mecânica à análise estrutural</h2><p>Fundamentos, métodos de análise, concreto armado e protendido, estruturas metálicas e aplicações em pontes e fundações. As notas foram organizadas para leitura progressiva, com equações e exemplos de cálculo.</p><a href="{{ '/notas/' | relative_url }}">Consultar as 13 notas do caderno →</a></div><figure class="diagram feature-diagram"><svg viewBox="0 0 340 200" role="img" aria-label="Modelo de viga biapoiada e diagrama de momento fletor"><g fill="none" stroke="currentColor" stroke-width="1.8"><path d="M35 80H305 M35 80l-12 18h24z M305 80l-12 18h24z M18 104h34 M288 104h34 M35 22H305"/><path d="M35 22v48m-4-7 4 7 4-7 M80 22v48m-4-7 4 7 4-7 M125 22v48m-4-7 4 7 4-7 M170 22v48m-4-7 4 7 4-7 M215 22v48m-4-7 4 7 4-7 M260 22v48m-4-7 4 7 4-7 M305 22v48m-4-7 4 7 4-7"/><path d="M35 168H305 M35 168Q170 78 305 168" stroke-width="1.5"/></g><g fill="currentColor" font-size="12"><text x="155" y="15">q</text><text x="10" y="171">M</text><text x="155" y="113">qL²/8</text><text x="145" y="190">L</text></g></svg><figcaption>Viga biapoiada · carregamento uniforme</figcaption></figure></div></section>
+
+## Alguns temas de estudo
+
+<ul class="chapter-list"><li class="chapter" data-search="Fundamentos Estática e estabilidade Equilíbrio, vínculos e reações."><a href="{{ '/notas/estatica/' | relative_url }}"><span class="chapter-no">02</span><span><strong>Estática e estabilidade</strong><small>Equilíbrio, vínculos e reações.</small></span><span class="chapter-arrow" aria-hidden="true">↗</span></a></li><li class="chapter" data-search="Análise estrutural Método dos deslocamentos Rigidez de elementos, coordenadas e graus de liberdade."><a href="{{ '/notas/metodo-deslocamentos/' | relative_url }}"><span class="chapter-no">07</span><span><strong>Método dos deslocamentos</strong><small>Rigidez de elementos, coordenadas e graus de liberdade.</small></span><span class="chapter-arrow" aria-hidden="true">↗</span></a></li><li class="chapter" data-search="Materiais Concreto armado Flexão, compatibilidade e equilíbrio de seção."><a href="{{ '/notas/concreto-armado/' | relative_url }}"><span class="chapter-no">09</span><span><strong>Concreto armado</strong><small>Flexão, compatibilidade e equilíbrio de seção.</small></span><span class="chapter-arrow" aria-hidden="true">↗</span></a></li><li class="chapter" data-search="Materiais Concreto protendido Excentricidade, tensões e etapas de análise."><a href="{{ '/notas/concreto-protendido/' | relative_url }}"><span class="chapter-no">10</span><span><strong>Concreto protendido</strong><small>Excentricidade, tensões e etapas de análise.</small></span><span class="chapter-arrow" aria-hidden="true">↗</span></a></li></ul>
+
+## Pesquisa e desenvolvimento
+
+<div class="editorial-list"><article><span class="eyebrow">2025–2026 · PIBIC/CNPq</span><h3><a href="{{ '/pesquisa/' | relative_url }}">Análise espacial e roteirização</a></h3><p>Pesquisa sobre mitigação do risco de roubo de cargas em operações de última milha, orientada pelo Prof. Dr. Luciano Aparecido Barbosa.</p></article><article><span class="eyebrow">Engenharia computacional</span><h3><a href="{{ '/projetos/' | relative_url }}">Projetos e ferramentas de cálculo</a></h3><p>Estudos de análise matricial, rotinas de cálculo e automação de verificações estruturais e geotécnicas.</p></article></div>
 
 ## Trajetória
-<div class="timeline"><article><span class="eyebrow">2026</span><h3>GEBASE Engenharia de Solos e Fundações</h3><p>Estágio em projetos: análise técnica, sondagens, estaqueamento e automação de verificações.</p></article><article><span class="eyebrow">2025–2026</span><h3>Iniciação científica · PIBIC/CNPq</h3><p>Pesquisa em análise espacial e logística, apresentada no XXXIV Congresso de Iniciação Científica da Unicamp.</p></article><article><span class="eyebrow">2025–2026</span><h3>30ª Semana de Engenharia Civil</h3><p>Comissão organizadora, administração e finanças.</p></article></div>
 
-## Conheça meu trabalho
-<div class="tiles">
-<a class="tile" href="{{ '/notas/' | relative_url }}"><span class="eyebrow">Biblioteca</span><h3>Notas técnicas</h3><p>Formulações, métodos e estudos de engenharia.</p><span class="more">Explorar →</span></a>
-<a class="tile" href="{{ '/certificacoes/' | relative_url }}"><span class="eyebrow">Formação</span><h3>Certificações e eventos</h3><p>Cursos, minicursos, congressos e atividades acadêmicas.</p><span class="more">Explorar →</span></a>
-</div>
-<div class="contact-strip"><div><h3>Vamos conversar?</h3><p>Engenharia, projetos, pesquisa e oportunidades de natureza analítica.</p></div><a class="btn" href="{{ '/contato/' | relative_url }}">Contato →</a></div>
+**UNICAMP** — graduação em Engenharia Civil, desde 2023.
+
+**GEBASE Engenharia de Solos e Fundações** — experiência de estágio em projetos, análise técnica, fundações e automação de cálculos.
+
+**30ª Semana de Engenharia Civil** — comissão organizadora, administração e finanças, 2025–2026.
+
+[Formação e certificações]({{ '/certificacoes/' | relative_url }}) · [Áreas de atuação]({{ '/areas/' | relative_url }}) · [Contato]({{ '/contato/' | relative_url }})
