@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="TÉKHNE">
+<defs><linearGradient id="a" x2=".8" y2="1"><stop stop-color="#f0e5d2"/><stop offset="1" stop-color="#b6a38c"/></linearGradient><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#806044"/><stop offset="1" stop-color="#b8844b"/></linearGradient><clipPath id="ear"><path d="M13 46 25 17 55 3 34 29Z"/></clipPath><clipPath id="body"><path d="M34 29 54 39 28 60 32 50Z"/></clipPath></defs>
+<rect width="64" height="64" rx="12" fill="#242322"/>
+<path d="M13 46 34 29 32 50Z" fill="#9e8971"/>
+<path d="M13 46 25 17 55 3 34 29Z" fill="url(#a)"/>
+<path clip-path="url(#ear)" d="M55 3 43 9Q39 13 40 17T34 23Q43 25 49 18ZM18 31Q23 28 25 34T22 41L13 46Z" fill="#80654e"/>
+<path d="M34 29 54 39 28 60 32 50Z" fill="#d9c9b3"/>
+<path clip-path="url(#body)" d="M49 35Q44 34 43 40T38 45Q33 46 33 51L38 52 54 39Z" fill="#8c7056"/>
+<path d="M54 39 61 53 28 60Z" fill="url(#b)"/>
+</svg>
