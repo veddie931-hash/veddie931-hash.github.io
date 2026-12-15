@@ -32,4 +32,6 @@ lang: pt-BR
 <p><a href="/projetos/">Projetos</a> · <a href="/trabalhos/">Trabalhos selecionados</a></p>
 <div class="section-heading"><span>03</span><h2>Pesquisa científica</h2></div>
 {% for item in site.data.curriculo.research %}<p class="publication-title"><a href="{{ item.url }}">{{ item.title | escape }}</a></p><p>{{ item.institution | escape }} · {{ item.period | escape }}</p>{% endfor %}
-<p><a href="/certificacoes/">Formação complementar</a> · <a href="/contato/">Contato</a></p>
+<div class="section-heading"><span>04</span><h2>Formação complementar</h2></div>
+<div class="work-list">{% assign courses = site.data.curriculo.certificates | where: "type", "Curso" %}{% for item in courses limit: 3 %}<article><span>{% if item.hours %}{{ item.hours }} h{% else %}Curso{% endif %}</span><div><h3><a href="/certificacoes/">{{ item.title | escape }}</a></h3><p>{{ item.institution | escape }}</p></div></article>{% endfor %}</div>
+<p><a href="/certificacoes/">Todas as certificações e eventos</a> · <a href="/contato/">Contato</a></p>
