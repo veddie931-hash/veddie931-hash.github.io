@@ -31,6 +31,12 @@ Um espaço para sistematizar conceitos de engenharia civil, com ênfase em estru
 <section class="chapter-group"><h2>Aplicações</h2><ol class="chapter-list"><li class="chapter" data-search="Aplicações Pontes: caminho de cargas e envoltórias Tabuleiro, longarinas, transversinas e distribuição de esforços."><a href="{{ '/notas/pontes/' | relative_url }}"><span class="chapter-no">12</span><span><strong>Pontes: caminho de cargas e envoltórias</strong><small>Tabuleiro, longarinas, transversinas e distribuição de esforços.</small></span><span class="chapter-arrow" aria-hidden="true">↗</span></a></li>
 <li class="chapter" data-search="Aplicações Fundações profundas: esforços e capacidade de carga Equilíbrio de grupos de estacas, resistência geotécnica e verificações."><a href="{{ '/notas/fundacoes/' | relative_url }}"><span class="chapter-no">13</span><span><strong>Fundações profundas: esforços e capacidade de carga</strong><small>Equilíbrio de grupos de estacas, resistência geotécnica e verificações.</small></span><span class="chapter-arrow" aria-hidden="true">↗</span></a></li></ol></section>
 
+## Leituras avançadas
+
+[Dinâmica estrutural, elementos finitos, placas e cascas](/notas/avancados/).
+
+[Índice de estudos por disciplina](/disciplinas/) · [Trabalhos acadêmicos](/trabalhos/)
+
 ## Leituras e referências
 
 [Bibliografia de engenharia de estruturas]({{ '/notas/bibliografia/' | relative_url }}) — obras de referência organizadas por área, para aprofundamento.

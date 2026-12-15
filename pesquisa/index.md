@@ -1,36 +1,41 @@
 ---
 layout: default
-title: Pesquisa
+title: "Pesquisa"
 permalink: /pesquisa/
 lang: pt-BR
 ---
 
-<p class="kicker">Pesquisa científica · UNICAMP</p>
+<p class="meta">Iniciação científica · PIBIC/CNPq · 2025–2026</p>
 
-# Iniciação científica
+# Análise espacial e roteirização de operações de última milha
 
-<p class="lead">Análise espacial e roteirização aplicadas à logística de última milha.</p>
+**Gabriel Batista de Lima Araújo** · Orientador: Prof. Dr. Luciano Aparecido Barbosa · FECFAU/UNICAMP.
 
-<div class="facts"><div><strong>PIBIC/CNPq</strong><span>Modalidade de bolsa</span></div><div><strong>12 meses</strong><span>Set. 2025 – ago. 2026</span></div><div><strong>2026</strong><span>Apresentação em congresso</span></div></div>
+## Pergunta de pesquisa
 
-## Projeto de pesquisa
+Como incorporar a distribuição espacial de roubo e furto de cargas às decisões de roteirização, de modo a avaliar o compromisso entre eficiência logística e exposição ao risco?
 
-**Título:** Análise espacial aplicada às operações de última milha para mitigação do risco de roubo/furto de cargas.
+## Metodologia
 
-**Instituição:** Universidade Estadual de Campinas — FECFAU.
+A pesquisa empregou dados georreferenciados de ocorrências, rede viária do OpenStreetMap e ferramentas de SIG, com destaque para o QGIS. A densidade de Kernel (KDE) permitiu representar uma superfície contínua de concentração de ocorrências, posteriormente associada a segmentos viários. Foram estudadas penalizações lineares e exponenciais da velocidade atribuída às vias, criando diferentes cenários de impedância para o roteamento.
 
-**Orientador:** Prof. Dr. Luciano Aparecido Barbosa.
+O esquema a seguir resume o fluxo: ocorrência → superfície de risco → associação à rede → custo de percurso → comparação de rotas. A penalização é um parâmetro de modelagem, não uma alteração real da velocidade regulamentada.
 
-**Vigência:** 01/09/2025 a 31/08/2026.
+## Modelo ilustrativo
 
-O trabalho investigou a aplicação de análise espacial e roteirização ao planejamento de operações logísticas, considerando a distribuição geográfica das ocorrências de roubo e furto de cargas.
+Em uma formulação genérica, pode-se representar a velocidade de cálculo por v(r)=v₀ exp(−αr), com risco adimensional r e parâmetro de aversão α≥0. O custo temporal de um segmento de comprimento L é L/v(r). O exemplo expressa o mecanismo de penalização, sem reproduzir os parâmetros exatos da pesquisa.
 
-## Apresentação em congresso
+## Resultados e limites
 
-**Análise espacial e roteirização para mitigação do risco de roubo de cargas em operações de última milha**
+A versão final UNICAMP recuperada do relatório indica que CT_EXP20 e CT_EXP50 apresentaram respostas espaciais consistentes, enquanto CT_EXP100 produziu ganho marginal reduzido frente ao CT_EXP50. A interpretação é baseada nos cenários experimentais e não demonstra redução causal de crimes reais. A comparação de alternativas precisa manter as condições de origem/destino e separar tempo estimado, extensão e exposição.
 
-XXXIV Congresso de Iniciação Científica da Unicamp, 21 a 23 de outubro de 2026. Participação como autor/expositor.
+## Divulgação
 
-<div class="tags"><span>Análise espacial</span><span>Logística</span><span>Roteirização</span><span>Gestão de riscos</span></div>
+Apresentação como autor/expositor no XXXIV Congresso de Iniciação Científica da Unicamp, de 21 a 23 de outubro de 2026, com o trabalho *Análise espacial e roteirização para mitigação do risco de roubo de cargas em operações de última milha*.
 
-[Consultar Currículo Lattes](https://lattes.cnpq.br/8862434046998188)
+## Documentação e referências
+
+- Relatório Final de Atividades de Iniciação Científica, versão final UNICAMP, 2026.
+- [QGIS](https://qgis.org/), [OpenStreetMap](https://www.openstreetmap.org/) e [Currículo Lattes](https://lattes.cnpq.br/8862434046998188).
+
+O projeto de iniciação científica ocorreu entre setembro de 2025 e agosto de 2026. Não são aqui declarados artigos publicados ou aceitos em periódicos.

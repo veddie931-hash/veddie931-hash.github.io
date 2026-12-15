@@ -32,6 +32,8 @@ Projeto de iniciação científica financiado pelo CNPq, com estudo de risco de 
 [Conhecer projeto de pesquisa]({{ '/pesquisa/' | relative_url }})
 
 ## Trabalhos acadêmicos
+
+[Consultar os seis relatos técnicos de trabalhos da graduação](/trabalhos/).
 {: #academicos}
 
 <div class="tiles"><article class="tile"><span class="eyebrow">Engenharia estrutural</span><h3>Estruturas de pontes</h3><p>Estudos de linhas de influência, esforços e envoltórias de carregamentos.</p></article><article class="tile"><span class="eyebrow">Infraestrutura</span><h3>Engenharia portuária</h3><p>Estudo de alternativas de implantação, bacias, berços de atracação e dragagem.</p></article><article class="tile"><span class="eyebrow">Infraestrutura</span><h3>Drenagem e pavimentação</h3><p>Desenvolvimento de memoriais de cálculo e representação técnica de seções.</p></article><article class="tile"><span class="eyebrow">Engenharia ambiental</span><h3>Gestão de resíduos urbanos</h3><p>Planejamento de coleta, tratamento e disposição final de resíduos sólidos para Itapira.</p></article></div>
