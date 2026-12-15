@@ -68,3 +68,16 @@ body.home-page .work-list article{padding:18px 0}
 @media(max-width:900px){.home-intro.home-hero{grid-template-columns:minmax(0,1fr) minmax(0,.85fr);gap:22px;padding:12px 0 25px}.home-facts a{padding:2px 12px}.home-facts a strong{font-size:16px}body.home-page .page-grid{padding-top:28px}}
 @media(max-width:650px){.home-intro.home-hero{display:flex;flex-direction:column;align-items:stretch;gap:22px;padding:4px 0 25px}.content .home-hero h1{font-size:38px}.hero-copy>p:not(.overline):not(.lead){font-size:14px}.hero-landscape img{max-width:480px;width:100%}.home-facts{grid-template-columns:repeat(2,minmax(0,1fr));gap:15px;padding:16px 0;margin:0 0 24px}.home-facts a,.home-facts a:first-child{padding:0 10px 0 0;border:0}.home-facts a:nth-child(odd){border-right:1px solid var(--line)}.home-facts a strong{font-size:16px}body.home-page .section-heading{margin-top:28px}}
 @media print{body.home-page .page-grid{padding:0}.hero-landscape,.home-actions,.home-facts{display:none!important}.home-intro.home-hero{display:block;padding:0}}
+
+/* Final homepage: full name on one line where the viewport permits. */
+@media screen and (min-width:901px){
+  .home-intro.home-hero{grid-template-columns:minmax(0,1.22fr) minmax(0,.78fr);gap:clamp(22px,3vw,42px)}
+  .content .home-hero h1{font-size:clamp(30px,3.15vw,43px);letter-spacing:-.045em;white-space:nowrap;max-width:none}
+  .hero-landscape img{max-width:none;width:100%;height:auto;object-fit:contain}
+}
+@media screen and (min-width:651px) and (max-width:900px){
+  .home-intro.home-hero{grid-template-columns:minmax(0,1fr);gap:24px}
+  .content .home-hero h1{font-size:clamp(31px,4.7vw,42px);white-space:nowrap;max-width:none}
+  .hero-copy{max-width:none}.hero-landscape{justify-content:flex-start}.hero-landscape img{max-width:680px}
+}
+@media screen and (max-width:650px){.content .home-hero h1{font-size:clamp(29px,7.2vw,38px);white-space:normal}}
