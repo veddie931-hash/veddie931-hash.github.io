@@ -22,6 +22,7 @@ lang: pt-BR
 <div class="project"><span class="eyebrow">Experiência profissional · 2026</span><h3>Integração de dados e cálculos</h3><p>Desenvolvimento de ferramentas de apoio à organização de carregamentos, combinações de esforços, parâmetros de estacas e perfis geotécnicos, com foco na automatização de verificações e na rastreabilidade de resultados.</p><div class="tags"><span>Planilhas</span><span>Geotecnia</span><span>Automação</span></div></div>
 
 ## Rotinas de cálculo estrutural
+{: #rotinas}
 
 Estudos computacionais em calculadora HP Prime e planilhas para análise estrutural, concreto armado e concreto protendido, com organização de entradas, etapas de cálculo e resultados.
 
@@ -36,6 +37,6 @@ Projeto de iniciação científica financiado pelo CNPq, com estudo de risco de 
 
 [Trabalhos selecionados](/trabalhos/).
 
-<div class="tiles"><article class="tile"><span class="eyebrow">Engenharia estrutural</span><h3>Estruturas de pontes</h3><p>Estudos de linhas de influência, esforços e envoltórias de carregamentos.</p></article><article class="tile"><span class="eyebrow">Infraestrutura</span><h3>Engenharia portuária</h3><p>Estudo de alternativas de implantação, bacias, berços de atracação e dragagem.</p></article><article class="tile"><span class="eyebrow">Infraestrutura</span><h3>Drenagem e pavimentação</h3><p>Desenvolvimento de memoriais de cálculo e representação técnica de seções.</p></article><article class="tile"><span class="eyebrow">Engenharia ambiental</span><h3>Gestão de resíduos urbanos</h3><p>Planejamento de coleta, tratamento e disposição final de resíduos sólidos para Itapira.</p></article></div>
+<div class="work-list"><article><span>2026</span><div><h3><a href="/trabalhos/pontes/">Análise estrutural de pontes</a></h3><p>Linhas de influência e envoltórias de esforços.</p></div></article><article><span>2026</span><div><h3><a href="/trabalhos/babitonga/">Travessia da Baía da Babitonga</a></h3><p>Concepção e comparação preliminar de alternativas estruturais.</p></div></article></div>
 
 [Consultar notas técnicas]({{ '/notas/' | relative_url }})

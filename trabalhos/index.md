@@ -1,17 +1,25 @@
 ---
 layout: default
-title: "Trabalhos acadêmicos"
+title: Trabalhos acadêmicos
 permalink: /trabalhos/
 lang: pt-BR
 ---
 
 # Trabalhos acadêmicos
 
-Projetos de graduação em estruturas, transportes e infraestrutura.
+## Estruturas e infraestrutura
 
-<ul class="publication-list"><li><a href="/trabalhos/pontes/"><strong>Memorial de cálculo de estruturas de pontes</strong></a><small>CV817 · 2026 · Trabalho em grupo</small></li>
-<li><a href="/trabalhos/itapira/"><strong>Plano de gestão de resíduos sólidos — Itapira</strong></a><small>CV843 · 2026 · Trabalho em grupo</small></li>
-<li><a href="/trabalhos/babitonga/"><strong>Concepção de travessia na Baía da Babitonga</strong></a><small>CV855 · 2026 · Estudo acadêmico coletivo</small></li>
-<li><a href="/trabalhos/portos/"><strong>Alternativas de implantação portuária</strong></a><small>CV832 · 2026 · Estudo acadêmico coletivo</small></li>
-<li><a href="/trabalhos/pavimentacao/"><strong>Representação de seções e drenagem de pavimentos</strong></a><small>CV825 · 2026 · Estudo acadêmico coletivo</small></li>
-<li><a href="/trabalhos/energia/"><strong>Representação de infraestrutura elétrica — Ananindeua</strong></a><small>CV856 · 2026 · Atividade acadêmica coletiva</small></li><li><a href="/pesquisa/"><strong>Roteirização e análise espacial de risco logístico</strong></a><small>PIBIC/CNPq · 2025–2026</small></li></ul>
+<div class="work-list">
+<article><span>2026</span><div><h3><a href="/trabalhos/pontes/">Análise estrutural de uma ponte em concreto</a></h3><p>Ações permanentes e móveis, linhas de influência e envoltórias de esforços em longarinas.</p><p class="entry-meta">CV817 · Trabalho em grupo</p></div></article>
+<article><span>2026</span><div><h3><a href="/trabalhos/babitonga/">Concepção de travessia na Baía da Babitonga</a></h3><p>Estudo preliminar de alternativas estruturais e de implantação.</p><p class="entry-meta">CV855 · Trabalho em grupo</p></div></article>
+</div>
+
+## Métodos computacionais
+
+- [Análise matricial de pórticos planos](/projetos/#estrutural)
+- [Rotinas de cálculo estrutural](/projetos/#rotinas)
+- [Estudo comparativo de uma viga hiperestática](/notas/viga-escorada/)
+
+## Pesquisa científica
+
+[Análise espacial e roteirização de operações de última milha](/pesquisa/) — PIBIC/CNPq, 2025–2026.

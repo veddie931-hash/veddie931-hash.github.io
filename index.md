@@ -19,9 +19,9 @@ lang: pt-BR
 <p class="section-link"><a href="/disciplinas/">Estudos selecionados</a> · <a href="/notas/bibliografia/">Bibliografia</a></p>
 
 <div class="section-heading"><span>02</span><h2>Trabalhos selecionados</h2></div>
-<div class="work-list"><article><span>2026</span><div><h3><a href="/trabalhos/pontes/">Análise de uma ponte em concreto</a></h3><p>Ações permanentes e móveis, linhas de influência e envoltórias de esforços nas longarinas.</p></div></article><article><span>2026</span><div><h3><a href="/projetos/#estrutural">Análise matricial de pórticos planos</a></h3><p>Formulação, implementação computacional e verificação de resultados.</p></div></article><article><span>2026</span><div><h3><a href="/trabalhos/itapira/">Gestão de resíduos sólidos de Itapira</a></h3><p>Diagnóstico, projeções e balanço de massas.</p></div></article></div>
+<div class="work-list"><article><span>2026</span><div><h3><a href="/trabalhos/pontes/">Análise de uma ponte em concreto</a></h3><p>Ações permanentes e móveis, linhas de influência e envoltórias de esforços nas longarinas.</p></div></article><article><span>2026</span><div><h3><a href="/projetos/#estrutural">Análise matricial de pórticos planos</a></h3><p>Formulação, implementação computacional e verificação de resultados.</p></div></article><article><span>2026</span><div><h3><a href="/trabalhos/babitonga/">Concepção de travessia na Baía da Babitonga</a></h3><p>Concepção estrutural e comparação preliminar de alternativas.</p></div></article></div>
 
-[Todos os trabalhos](/trabalhos/)
+[Trabalhos acadêmicos](/trabalhos/)
 
 <div class="section-heading"><span>03</span><h2>Pesquisa</h2></div>
 
