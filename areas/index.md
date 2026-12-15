@@ -1,48 +1,48 @@
 ---
 layout: default
-title: Áreas de atuação
+title: "Áreas de atuação"
 permalink: /areas/
 lang: pt-BR
 ---
 
-<p class="kicker">Competências e aplicações</p>
+# Áreas de atuação e estudo
 
-# Áreas de atuação
+## Geotecnia
 
+Tensões efetivas, adensamento, resistência e contenções.
 
+[Estudos e aplicações](/notas/#geotecnia).
 
-<div class="jump"><a href="#estruturas">Estruturas</a><a href="#geotecnia">Geotecnia</a><a href="#computacao">Computação</a><a href="#dados">Dados</a><a href="#infraestrutura">Infraestrutura</a></div>
+## Fundações
+
+Capacidade de carga, estaqueamento, sapatas e blocos.
+
+[Estudos e aplicações](/notas/#fundacoes).
 
 ## Estruturas
-{: #estruturas}
 
-Estudos de análise de estruturas reticuladas, método dos deslocamentos, concreto armado e protendido, estruturas de pontes e formulações matriciais. Desenvolvimento de rotinas para cálculo de deslocamentos, esforços internos e reações de apoio.
+Mecânica dos sólidos, análise matricial, estabilidade e concreto.
 
-[Caderno de engenharia]({{ '/notas/' | relative_url }}) · [Explorar estudos estruturais]({{ '/projetos/#estrutural' | relative_url }}) · [Formulação matricial]({{ '/notas/analise-matricial/' | relative_url }})
+[Estudos e aplicações](/notas/#estruturas).
 
-## Geotecnia e fundações
-{: #geotecnia}
+## Energia
 
-Experiência de estágio em apoio à análise de fundações e contenções, interpretação de sondagens, avaliação de capacidade de carga de estacas, verificações de esforços e análise técnica de projetos.
+Sistemas elétricos, potência, perdas e infraestrutura.
 
-[Conhecer a experiência profissional]({{ '/curriculo/#experiencia' | relative_url }})
+[Estudos e aplicações](/notas/#energia).
+
+## Matemática
+
+Álgebra linear, equações diferenciais e cálculo numérico.
+
+[Estudos e aplicações](/notas/#matematica).
+
+## Física
+
+Campos elétricos, circuitos e indução.
+
+[Estudos e aplicações](/notas/#fisica).
 
 ## Métodos computacionais
-{: #computacao}
 
-Desenvolvimento de planilhas integradas, automação de verificações e rotinas de cálculo. Organização de dados de entrada, processamento matricial, visualização de resultados e documentação técnica.
-
-<div class="tags"><span>Excel</span><span>Google Sheets</span><span>AutoCAD</span><span>SMath</span><span>GitHub</span><span>LaTeX</span></div>
-
-## Dados, logística e operações
-{: #dados}
-
-Aplicação de raciocínio quantitativo, análise espacial e organização de informações à resolução de problemas. Pesquisa em roteirização de operações de última milha e mitigação de riscos.
-
-[Ver pesquisa]({{ '/pesquisa/' | relative_url }})
-
-## Infraestrutura
-{: #infraestrutura}
-
-Formação acadêmica em transportes, pontes, portos, drenagem, pavimentação e gestão de resíduos sólidos urbanos.
-
+Modelagem, integração de dados, análise numérica e verificações de engenharia. [Projetos](/projetos/).

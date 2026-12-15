@@ -5,7 +5,7 @@ permalink: /projetos/
 lang: pt-BR
 ---
 
-<p class="kicker">Portfólio técnico</p>
+
 
 # Projetos e desenvolvimentos
 
@@ -16,10 +16,12 @@ lang: pt-BR
 
 <div class="project"><span class="eyebrow">Desenvolvimento computacional · 2026</span><h3>Método dos deslocamentos</h3><p>Rotinas de análise de pórticos planos com definição de nós, barras, vínculos e carregamentos, montagem de matrizes de rigidez, cálculo de deslocamentos e recuperação de esforços e reações.</p><div class="tags"><span>Métodos matriciais</span><span>Equilíbrio</span><span>Diagramas N, V, M</span></div><a href="{{ '/notas/analise-matricial/' | relative_url }}">Ler formulação técnica →</a></div>
 
-## Automação de verificações de fundações
+## Integração de verificações geotécnicas
 {: #fundacoes}
 
-<div class="project"><span class="eyebrow">Experiência profissional · 2026</span><h3>Integração de dados e cálculos</h3><p>Desenvolvimento de ferramentas de apoio à organização de carregamentos, combinações de esforços, parâmetros de estacas e perfis geotécnicos, com foco na automatização de verificações e na rastreabilidade de resultados.</p><div class="tags"><span>Planilhas</span><span>Geotecnia</span><span>Automação</span></div></div>
+Estudos de integração entre esforços por combinação, geometria de fundações e perfis de sondagens. A formulação inclui curvas de capacidade por profundidade, distribuição de esforços em grupos de estacas, pressões de contato em bases poligonais e verificações de consistência.
+
+[Estudo e arquitetura de cálculo](/projetos/fundacoes/) · [Capacidade de estacas](/notas/capacidade-estacas/) · [Sapatas poligonais](/notas/sapatas-poligonais/)
 
 ## Rotinas de cálculo estrutural
 {: #rotinas}
