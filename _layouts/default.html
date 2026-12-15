@@ -4,6 +4,17 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="{{ page.description | default: site.description | escape }}">
 <title>{{ page.title | escape }} — Gabriel Araújo</title>
+<link rel="canonical" href="{{ page.url | absolute_url }}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="{{ site.title | escape }}">
+<meta property="og:title" content="{{ page.title | escape }} — Gabriel Araújo">
+<meta property="og:description" content="{{ page.description | default: site.description | escape }}">
+<meta property="og:url" content="{{ page.url | absolute_url }}">
+<meta property="og:image" content="{{ '/assets/img/ponte-luz-natural.webp' | absolute_url }}">
+<meta name="twitter:card" content="summary_large_image">
+{% if page.url == '/' %}<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":{{ site.data.curriculo.name | jsonify }},"url":{{ site.url | jsonify }},"description":{{ site.data.curriculo.summary | jsonify }},"sameAs":[{{ site.data.curriculo.lattes | jsonify }},{{ site.data.curriculo.linkedin | jsonify }},"https://github.com/veddie931-hash"],"affiliation":{"@type":"CollegeOrUniversity","name":"Universidade Estadual de Campinas"}}
+</script>{% endif %}
 <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}?v={{ site.github.build_revision | default: '20261215v4' }}">
 <script>window.MathJax={tex:{inlineMath:[['\\(','\\)']],displayMath:[['$$','$$'],['\\[','\\]']]},options:{skipHtmlTags:['script','noscript','style','textarea','pre','code']}};</script>
 <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script>
