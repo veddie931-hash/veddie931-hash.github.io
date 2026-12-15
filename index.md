@@ -2,80 +2,40 @@
 layout: default
 title: Início
 permalink: /
+lang: pt-BR
 ---
 
-<p class="kicker">Engenharia Civil · UNICAMP</p>
+<section class="hero">
+<p class="kicker">Engenharia civil · Pesquisa aplicada · Tecnologia</p>
+<h1>Gabriel Batista de Lima Araújo</h1>
+<p class="lead">Engenharia, análise técnica e soluções computacionais.</p>
+<p>Graduando em Engenharia Civil pela UNICAMP, com experiência em projetos geotécnicos e de fundações, pesquisa científica e desenvolvimento de ferramentas para análise e automação de processos.</p>
+<div class="actions"><a class="btn" href="{{ '/projetos/' | relative_url }}">Explorar projetos <span>→</span></a><a class="btn alt" href="{{ '/curriculo/' | relative_url }}">Ver currículo</a></div>
+<div class="facts"><div><strong>UNICAMP</strong><span>Engenharia Civil</span></div><div><strong>GEBASE</strong><span>Projetos e geotecnia</span></div><div><strong>PIBIC/CNPq</strong><span>Pesquisa · 2025–2026</span></div></div>
+</section>
 
-# Gabriel Batista de Lima Araújo
+## Áreas de atuação
+<div class="tiles">
+<a class="tile" href="{{ '/areas/#estruturas' | relative_url }}"><span class="eyebrow">01 · Engenharia</span><h3>Estruturas</h3><p>Análise estrutural, sistemas reticulados, concreto e métodos matriciais.</p><span class="more">Explorar →</span></a>
+<a class="tile" href="{{ '/areas/#geotecnia' | relative_url }}"><span class="eyebrow">02 · Engenharia</span><h3>Geotecnia e fundações</h3><p>Interpretação de sondagens, capacidade de estacas e avaliações técnicas.</p><span class="more">Explorar →</span></a>
+<a class="tile" href="{{ '/areas/#computacao' | relative_url }}"><span class="eyebrow">03 · Tecnologia</span><h3>Computação aplicada</h3><p>Automação de cálculos, modelagem, planilhas e desenvolvimento de ferramentas.</p><span class="more">Explorar →</span></a>
+<a class="tile" href="{{ '/areas/#dados' | relative_url }}"><span class="eyebrow">04 · Análise</span><h3>Dados e operações</h3><p>Raciocínio quantitativo, logística, planejamento e organização de processos.</p><span class="more">Explorar →</span></a>
+</div>
 
-<p class="subtitle">Formação acadêmica, pesquisa e experiência profissional</p>
+## Projetos em destaque
+<div class="tiles">
+<a class="tile" href="{{ '/projetos/#estrutural' | relative_url }}"><span class="eyebrow">Modelagem</span><h3>Análise matricial de estruturas</h3><p>Implementação de rotinas para deslocamentos, reações e diagramas de esforços.</p><span class="more">Explorar →</span></a>
+<a class="tile" href="{{ '/projetos/#fundacoes' | relative_url }}"><span class="eyebrow">Automação</span><h3>Verificações geotécnicas</h3><p>Integração de dados de sondagens, combinações de carga e verificações de capacidade.</p><span class="more">Explorar →</span></a>
+<a class="tile" href="{{ '/pesquisa/' | relative_url }}"><span class="eyebrow">Pesquisa científica</span><h3>Roteirização e análise espacial</h3><p>Iniciação científica PIBIC/CNPq aplicada ao risco de roubo de cargas.</p><span class="more">Explorar →</span></a>
+<a class="tile" href="{{ '/projetos/#academicos' | relative_url }}"><span class="eyebrow">Infraestrutura</span><h3>Estudos de engenharia</h3><p>Projetos acadêmicos de pontes, pavimentação, portos e gestão de resíduos.</p><span class="more">Explorar →</span></a>
+</div>
 
-Graduando em Engenharia Civil pela Universidade Estadual de Campinas (UNICAMP) e estagiário na GEBASE Engenharia de Solos e Fundações, na área de projetos. Foi bolsista de iniciação científica pelo PIBIC/CNPq entre 2025 e 2026, com pesquisa voltada à análise espacial e à roteirização de operações logísticas.
+## Trajetória
+<div class="timeline"><article><span class="eyebrow">2026</span><h3>GEBASE Engenharia de Solos e Fundações</h3><p>Estágio em projetos: análise técnica, sondagens, estaqueamento e automação de verificações.</p></article><article><span class="eyebrow">2025–2026</span><h3>Iniciação científica · PIBIC/CNPq</h3><p>Pesquisa em análise espacial e logística, apresentada no XXXIV Congresso de Iniciação Científica da Unicamp.</p></article><article><span class="eyebrow">2025–2026</span><h3>30ª Semana de Engenharia Civil</h3><p>Comissão organizadora, administração e finanças.</p></article></div>
 
-Seus interesses acadêmicos incluem engenharia de estruturas, geotecnia, fundações e métodos computacionais aplicados à engenharia civil.
-
-<h2 id="formacao">Formação acadêmica</h2>
-
-### Universidade Estadual de Campinas — UNICAMP
-
-<p class="entry-meta">2023 – em andamento · Graduação</p>
-
-Engenharia Civil — Faculdade de Engenharia Civil, Arquitetura e Urbanismo (FECFAU).
-
-<h2 id="pesquisa">Pesquisa</h2>
-
-### Iniciação científica — PIBIC/CNPq
-
-<p class="entry-meta">Set. 2025 – ago. 2026 · UNICAMP</p>
-
-**Projeto:** Análise espacial aplicada às operações de última milha para mitigação do risco de roubo/furto de cargas.
-
-**Orientador:** Prof. Dr. Luciano Aparecido Barbosa.
-
-Estudo da aplicação de análise espacial e roteirização ao planejamento de operações logísticas de última milha, considerando a distribuição geográfica de ocorrências de roubo e furto de cargas.
-
-### Apresentação de trabalho
-
-<p class="entry-meta">Out. 2026 · XXXIV Congresso de Iniciação Científica da Unicamp</p>
-
-Análise espacial e roteirização para mitigação do risco de roubo de cargas em operações de última milha. Participação como autor e expositor, em formato de pôster.
-
-<h2 id="experiencia">Experiência profissional e acadêmica</h2>
-
-### GEBASE Engenharia de Solos e Fundações
-
-<p class="entry-meta">2026 · Estagiário de Engenharia Civil</p>
-
-Atuação na área de projetos de fundações e contenções, com apoio à análise e compatibilização de projetos, interpretação de sondagens, verificação de esforços e desenvolvimento de ferramentas de apoio aos cálculos de engenharia.
-
-### 30ª Semana de Engenharia Civil — UNICAMP
-
-<p class="entry-meta">Ago. 2025 – ago. 2026 · Comissão organizadora</p>
-
-Assessor da área de administração e finanças, com participação nas atividades de organização do evento.
-
-<h2 id="projetos">Projetos e estudos</h2>
-
-### Análise matricial de estruturas planas
-
-<p class="entry-meta">2026 · Estudo computacional</p>
-
-Estudos de implementação de métodos matriciais para estruturas reticuladas planas, incluindo deslocamentos, reações de apoio e esforços internos.
-
-[Nota técnica: formulação matricial da análise estrutural]({{ '/notas/analise-matricial/' | relative_url }}).
-
-### Rotinas de cálculo aplicadas à engenharia
-
-<p class="entry-meta">2026 · Estudo computacional</p>
-
-Desenvolvimento de rotinas de estudo para análise estrutural e cálculos de concreto armado e protendido. Os materiais aqui apresentados têm finalidade acadêmica.
-
-<h2 id="formacao-complementar">Formação complementar selecionada</h2>
-
-- Minicurso — Geobrugg, 27ª Semana da Engenharia Civil, UNICAMP.
-- Minicurso — SINAENCO, 27ª Semana da Engenharia Civil, UNICAMP.
-- Palestra — A criatividade na concepção estrutural, 55&25 FECFAU, 2024.
-- Palestra — Madeira, o material construtivo do século XXI, 55&25 FECFAU, 2024.
-- Programa de Mentoria da Unicamp — Mentorados, 2023 (40 h).
-
-O histórico acadêmico pode ser consultado no [Currículo Lattes](https://lattes.cnpq.br/8862434046998188).
+## Conheça meu trabalho
+<div class="tiles">
+<a class="tile" href="{{ '/notas/' | relative_url }}"><span class="eyebrow">Biblioteca</span><h3>Notas técnicas</h3><p>Formulações, métodos e estudos de engenharia.</p><span class="more">Explorar →</span></a>
+<a class="tile" href="{{ '/certificacoes/' | relative_url }}"><span class="eyebrow">Formação</span><h3>Certificações e eventos</h3><p>Cursos, minicursos, congressos e atividades acadêmicas.</p><span class="more">Explorar →</span></a>
+</div>
+<div class="contact-strip"><div><h3>Vamos conversar?</h3><p>Engenharia, projetos, pesquisa e oportunidades de natureza analítica.</p></div><a class="btn" href="{{ '/contato/' | relative_url }}">Contato →</a></div>

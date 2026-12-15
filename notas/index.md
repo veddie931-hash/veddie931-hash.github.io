@@ -2,18 +2,19 @@
 layout: default
 title: Notas técnicas
 permalink: /notas/
+lang: pt-BR
 ---
 
-<p class="kicker">Estudos · Métodos computacionais</p>
+<p class="kicker">Biblioteca de engenharia</p>
 
 # Notas técnicas
 
-Registros de estudo em engenharia civil, com apresentação de formulações, hipóteses e exemplos de aplicação. Os materiais têm finalidade acadêmica e não substituem a análise de um projeto real.
+Formulações, métodos e estudos organizados por tema.
 
-### [Formulação matricial da análise estrutural]({{ '/notas/analise-matricial/' | relative_url }})
+## Estruturas e métodos computacionais
 
-<p class="entry-meta">Método dos deslocamentos · Estruturas reticuladas planas</p>
+<div class="tiles">
+<a class="tile" href="{{ '/notas/analise-matricial/' | relative_url }}"><span class="eyebrow">Nota 01 · Análise estrutural</span><h3>Formulação matricial da análise estrutural</h3><p>Método dos deslocamentos, equilíbrio global, condições de contorno e recuperação de reações.</p><span class="more">Explorar →</span></a>
+</div>
 
-Equação de equilíbrio global, condições de contorno e recuperação de reações de apoio.
-
-[Voltar à página inicial]({{ '/' | relative_url }}).
+[Ver projetos de engenharia]({{ '/projetos/' | relative_url }})

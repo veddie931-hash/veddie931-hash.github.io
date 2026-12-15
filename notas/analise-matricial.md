@@ -4,7 +4,7 @@ title: Formulação matricial da análise estrutural
 permalink: /notas/analise-matricial/
 ---
 
-<p class="kicker">Nota de estudo · 01</p>
+<p class="kicker">Nota técnica · 01</p>
 
 # Formulação matricial da análise estrutural
 
@@ -40,7 +40,5 @@ Para uma estrutura estável e adequadamente vinculada, a solução desse sistema
 3. Montar o sistema de equilíbrio e aplicar as condições de contorno.
 4. Resolver os deslocamentos, recuperar reações e esforços elementares.
 5. Verificar equilíbrio, compatibilidade e coerência dos resultados.
-
-<div class="note">Material introdutório de estudo, sem validação para aplicação direta em projeto profissional. Não contém dados ou métodos internos de empresas.</div>
 
 [Voltar às notas técnicas]({{ '/notas/' | relative_url }}).
