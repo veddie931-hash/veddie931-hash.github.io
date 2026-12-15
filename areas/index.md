@@ -9,7 +9,7 @@ lang: pt-BR
 
 # Áreas de atuação
 
-Formação em engenharia civil e experiência na interface entre análise técnica, modelagem e métodos computacionais.
+
 
 <div class="jump"><a href="#estruturas">Estruturas</a><a href="#geotecnia">Geotecnia</a><a href="#computacao">Computação</a><a href="#dados">Dados</a><a href="#infraestrutura">Infraestrutura</a></div>
 
@@ -46,6 +46,3 @@ Aplicação de raciocínio quantitativo, análise espacial e organização de in
 
 Formação acadêmica em transportes, pontes, portos, drenagem, pavimentação e gestão de resíduos sólidos urbanos.
 
-## Possibilidades profissionais
-
-Interesse em oportunidades em engenharia e consultoria, infraestrutura, energia, indústria, planejamento, logística, operações, análise de dados e funções quantitativas, inclusive no mercado financeiro.

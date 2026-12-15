@@ -23,7 +23,7 @@ Para o momento móvel na seção x=11 m, adotaram-se as ordenadas 4,75; 5,50; 4,
 
 ## Verificações
 
-Rastrear unidades, áreas tributárias, ocupação de carga e posições críticas; comparar resultados de cálculo manual e modelagem sem confundir resultados de versões diferentes.
+A análise da distribuição transversal evita dupla contagem das parcelas permanentes. Para o carregamento móvel, a posição crítica depende da seção e da grandeza solicitante. O cálculo das envoltórias deve considerar as configurações admissíveis de carga e as combinações correspondentes.
 
 Trabalho desenvolvido em grupo na disciplina Estruturas de Pontes (CV817), FECFAU/UNICAMP, 2026.
 
