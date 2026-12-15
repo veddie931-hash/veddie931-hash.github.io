@@ -9,7 +9,7 @@ lang: en
 
 # Gabriel Batista de Lima Araújo
 
-<p class="lead">Structural engineering, research and computational methods.</p>
+<p class="lead">Geotechnical engineering, foundations, structures and computational methods.</p>
 
 Civil Engineering undergraduate at the University of Campinas (UNICAMP), with experience in geotechnical and foundation engineering projects, undergraduate research and the development of computational tools for engineering.
 
@@ -17,7 +17,7 @@ Civil Engineering undergraduate at the University of Campinas (UNICAMP), with ex
 
 ## Education
 
-University of Campinas — Civil Engineering, undergraduate degree in progress (since 2023).
+University of Campinas (UNICAMP) — Civil Engineering, undergraduate degree in progress (since 2023).
 
 ## Experience
 
@@ -35,7 +35,21 @@ Spatial analysis and routing for cargo theft risk mitigation in last-mile logist
 
 Structural engineering, geotechnics and foundations, computational methods, engineering automation, logistics, data analysis and infrastructure.
 
-## Selected studies
+## Selected training
+
+- Basic structural design using TQS — Capacita Crea-MG, 12 hours.
+- Structural analysis of framed steel systems — Capacita Crea-MG, 12 hours.
+- UNICAMP Mentoring Program (mentee) — 2023, 40 hours.
+
+See the [full list of certificates (Portuguese)](/certificacoes/).
+
+## Academic and professional profiles
+
+- [Lattes CV — CNPq](https://lattes.cnpq.br/8862434046998188)
+- [LinkedIn](https://www.linkedin.com/in/gabriel-batista-de-lima-ara%C3%BAjo-8a7aa2262/)
+- [GitHub](https://github.com/veddie931-hash)
+
+## Selected studies (Portuguese)
 
 - [Structural mechanics and computational analysis](/notas/)
 - [Engineering projects](/projetos/)
