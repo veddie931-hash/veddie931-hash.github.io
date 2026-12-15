@@ -1,0 +1,32 @@
+{% assign cv = site.data.curriculo %}
+<article class="cv-document{% if page.compact %} cv-compact{% endif %}">
+<header class="cv-heading">
+<h1>{{ cv.name | escape }}</h1>
+<p class="cv-subtitle">{{ cv.headline | escape }}</p>
+<p class="cv-contact">{{ cv.location | escape }}<br><a href="{{ cv.site }}">{{ cv.site | remove: 'https://' | remove: '/' }}</a> · <a href="{{ cv.lattes }}">Lattes 8862434046998188</a> · <a href="{{ cv.linkedin }}">LinkedIn</a></p>
+</header>
+<div class="cv-actions actions">
+<button class="btn" type="button" onclick="window.print()">Salvar em PDF / imprimir</button>
+{% if page.compact %}<a class="btn alt" href="/curriculo/">Currículo completo</a>{% else %}<a class="btn alt" href="/curriculo/profissional/">Versão profissional resumida</a>{% endif %}
+<a class="btn alt" href="{{ cv.lattes }}">Lattes</a>
+</div>
+<p class="cv-summary">{{ cv.summary | escape }}</p>
+<section class="cv-section"><h2>Formação acadêmica</h2>
+{% for e in cv.education %}
+<div class="cv-entry"><div class="cv-row"><h3>{{ e.title | escape }}</h3><span>{{ e.period | escape }}</span></div><p class="cv-institution">{{ e.institution | escape }}</p></div>
+{% endfor %}</section>
+<section class="cv-section"><h2>Experiência e pesquisa</h2>
+{% for e in cv.experience %}
+<div class="cv-entry"><div class="cv-row"><h3>{{ e.title | escape }}</h3><span>{{ e.period | escape }}</span></div><p class="cv-institution">{{ e.institution | escape }}</p>
+{% if e.bullets.size > 0 %}<ul>{% for b in e.bullets %}<li>{{ b | escape }}</li>{% endfor %}</ul>{% endif %}</div>
+{% endfor %}</section>
+<section class="cv-section"><h2>Produção acadêmica</h2>
+{% for e in cv.research %}<div class="cv-entry"><h3><a href="{{ e.url }}">{{ e.title | escape }}</a></h3><p class="cv-institution">{{ e.institution | escape }} · {{ e.period | escape }}</p><p>{{ e.description | escape }}</p></div>{% endfor %}</section>
+<section class="cv-section"><h2>Projetos selecionados</h2>
+{% for e in cv.projects %}<div class="cv-entry cv-project"><h3><a href="{{ e.url }}">{{ e.title | escape }}</a></h3><p>{{ e.description | escape }}</p></div>{% endfor %}</section>
+<section class="cv-section"><h2>Competências técnicas</h2>
+<p>{{ cv.skills | join: " · " | escape }}</p></section>
+{% unless page.compact %}<section class="cv-section"><h2>Formação complementar</h2>
+{% for e in cv.certificates %}<div class="cv-entry cv-cert"><h3>{{ e.title | escape }}</h3><p>{{ e.institution | escape }}{% if e.period %} · {{ e.period | escape }}{% endif %}{% if e.hours %} · {{ e.hours }} h{% endif %}</p></div>{% endfor %}</section>{% endunless %}
+<p class="cv-site-link"><a href="/certificacoes/">Certificações e eventos</a> · <a href="/projetos/">Projetos técnicos</a></p>
+</article>

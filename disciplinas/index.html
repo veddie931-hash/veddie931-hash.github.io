@@ -1,0 +1,14 @@
+---
+layout: default
+title: Estudos selecionados
+permalink: /disciplinas/
+lang: pt-BR
+---
+<p class="overline">Engenharia e ciências aplicadas</p>
+<h1>Estudos selecionados</h1>
+<div class="study-grid six-topics">
+{% for group in site.data.estudos %}
+<a class="study-tile" href="/notas/#{{ group.id }}"><span>{{ group.number }}</span><h3>{{ group.title | escape }}</h3><p>{{ group.description | escape }}</p></a>
+{% endfor %}
+</div>
+<p class="section-link"><a href="/notas/">Índice completo do caderno →</a></p>

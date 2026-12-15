@@ -1,0 +1,40 @@
+---
+layout: default
+title: Caderno de engenharia
+permalink: /notas/
+lang: pt-BR
+---
+<header class="library-head">
+<p class="overline">Engenharia e ciências aplicadas</p>
+<h1>Caderno de engenharia</h1>
+<p class="library-summary">Estudos técnicos em seis áreas, com formulações, exemplos de cálculo e aplicações.</p>
+</header>
+<nav class="topic-jump" aria-label="Áreas de estudo">
+{% for group in site.data.estudos %}
+<a href="#{{ group.id }}">{{ group.title | escape }}</a>
+{% endfor %}
+</nav>
+<div class="library-filter">
+<label for="study-search">Buscar um assunto</label>
+<input id="study-search" type="search" placeholder="Ex.: estacas, autovalores, concreto..." autocomplete="off">
+<span id="study-count" aria-live="polite"></span>
+</div>
+<div id="study-library">
+{% for group in site.data.estudos %}
+<section class="study-section" id="{{ group.id }}">
+{% if group.id == 'estruturas' %}
+<div id="fundamentos"></div><div id="analise"></div><div id="materiais"></div><div id="aplicacoes"></div>
+{% endif %}
+<div class="section-heading"><span>{{ group.number }}</span><h2>{{ group.title | escape }}</h2></div>
+<p class="topic-desc">{{ group.description | escape }}</p>
+<div class="index-table">
+{% for item in group.entries %}
+<a class="study-entry" href="{{ item.url | relative_url }}"><span>{{ item.title | escape }}</span><span class="entry-arrow" aria-hidden="true">↗</span></a>
+{% endfor %}
+</div>
+</section>
+{% endfor %}
+</div>
+<p id="study-empty" hidden>Nenhum estudo encontrado. Experimente outro termo.</p>
+<p class="section-link"><a href="/notas/bibliografia/">Bibliografia</a> · <a href="/projetos/">Projetos</a></p>
+<script defer src="{{ '/assets/js/study-search.js' | relative_url }}?v={{ site.github.build_revision | default: '20261215b' }}"></script>

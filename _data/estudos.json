@@ -1,0 +1,182 @@
+[
+  {
+    "id": "geotecnia",
+    "number": "01",
+    "title": "Geotecnia",
+    "description": "Tensões efetivas, adensamento, resistência e contenções.",
+    "entries": [
+      {
+        "url": "/notas/adensamento/",
+        "title": "Tensões efetivas e adensamento"
+      },
+      {
+        "url": "/notas/contencoes/",
+        "title": "Resistência ao cisalhamento e contenções"
+      }
+    ]
+  },
+  {
+    "id": "fundacoes",
+    "number": "02",
+    "title": "Fundações",
+    "description": "Capacidade de carga, estaqueamento, sapatas e blocos.",
+    "entries": [
+      {
+        "url": "/notas/capacidade-estacas/",
+        "title": "Capacidade axial e combinações de esforços"
+      },
+      {
+        "url": "/notas/sapatas-poligonais/",
+        "title": "Sapatas: contato e geometria poligonal"
+      },
+      {
+        "url": "/notas/blocos-estacas/",
+        "title": "Blocos rígidos: bielas e tirantes"
+      },
+      {
+        "url": "/notas/fundacoes/",
+        "title": "Fundações profundas: esforços e capacidade"
+      }
+    ]
+  },
+  {
+    "id": "estruturas",
+    "number": "03",
+    "title": "Estruturas",
+    "description": "Mecânica dos sólidos, análise matricial, estabilidade e concreto.",
+    "entries": [
+      {
+        "url": "/notas/estatica/",
+        "title": "Equilíbrio, vínculos e estabilidade"
+      },
+      {
+        "url": "/notas/esforcos-internos/",
+        "title": "Esforços internos N, V e M"
+      },
+      {
+        "url": "/notas/resistencia-materiais/",
+        "title": "Tensões e deformações"
+      },
+      {
+        "url": "/notas/deformadas/",
+        "title": "Linha elástica"
+      },
+      {
+        "url": "/notas/energia-deformacao/",
+        "title": "Energia de deformação e Castigliano"
+      },
+      {
+        "url": "/notas/metodo-das-forcas/",
+        "title": "Método das forças"
+      },
+      {
+        "url": "/notas/metodo-deslocamentos/",
+        "title": "Método dos deslocamentos"
+      },
+      {
+        "url": "/notas/analise-matricial/",
+        "title": "Formulação matricial"
+      },
+      {
+        "url": "/notas/viga-escorada/",
+        "title": "Viga escorada: dois métodos"
+      },
+      {
+        "url": "/notas/estabilidade-elastica/",
+        "title": "Estabilidade e autovalores"
+      },
+      {
+        "url": "/notas/linhas-influencia/",
+        "title": "Linhas de influência"
+      },
+      {
+        "url": "/notas/concreto-armado/",
+        "title": "Concreto armado"
+      },
+      {
+        "url": "/notas/cisalhamento-concreto/",
+        "title": "Cisalhamento em concreto armado"
+      },
+      {
+        "url": "/disciplinas/cv816/",
+        "title": "Flexocompressão e estabilidade"
+      },
+      {
+        "url": "/notas/concreto-protendido/",
+        "title": "Concreto protendido"
+      },
+      {
+        "url": "/disciplinas/cv815/",
+        "title": "Perdas e compatibilidade"
+      },
+      {
+        "url": "/notas/estruturas-metalicas/",
+        "title": "Estruturas metálicas"
+      },
+      {
+        "url": "/notas/pontes/",
+        "title": "Pontes e envoltórias"
+      },
+      {
+        "url": "/notas/avancados/",
+        "title": "Dinâmica, elementos finitos, placas e cascas"
+      },
+      {
+        "url": "/disciplinas/cv715/",
+        "title": "Análise matricial de pórticos planos"
+      },
+      {
+        "url": "/disciplinas/cv817/",
+        "title": "Pontes: ações e envoltórias"
+      }
+    ]
+  },
+  {
+    "id": "energia",
+    "number": "04",
+    "title": "Energia",
+    "description": "Sistemas elétricos, potência, perdas e infraestrutura.",
+    "entries": [
+      {
+        "url": "/notas/transmissao-energia/",
+        "title": "Transmissão de energia e redes"
+      },
+      {
+        "url": "/notas/armazenamento-energia/",
+        "title": "Armazenamento de energia"
+      }
+    ]
+  },
+  {
+    "id": "matematica",
+    "number": "05",
+    "title": "Matemática",
+    "description": "Álgebra linear, equações diferenciais e cálculo numérico.",
+    "entries": [
+      {
+        "url": "/notas/algebra-numerica/",
+        "title": "Álgebra linear e métodos numéricos"
+      },
+      {
+        "url": "/disciplinas/ma311/",
+        "title": "Equações diferenciais aplicadas"
+      }
+    ]
+  },
+  {
+    "id": "fisica",
+    "number": "06",
+    "title": "Física",
+    "description": "Mecânica, oscilações, campos elétricos, circuitos e indução.",
+    "entries": [
+      {
+        "url": "/notas/dinamica-oscilacoes/",
+        "title": "Movimento, energia e oscilações"
+      },
+      {
+        "url": "/notas/eletromagnetismo/",
+        "title": "Campos, circuitos e indução"
+      }
+    ]
+  }
+]

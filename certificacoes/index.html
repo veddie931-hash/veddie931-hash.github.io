@@ -1,0 +1,17 @@
+---
+layout: default
+title: Certificações e eventos
+permalink: /certificacoes/
+lang: pt-BR
+---
+{% assign cv = site.data.curriculo %}
+<p class="overline">Formação complementar</p>
+<h1>Certificações e eventos</h1>
+<div class="section-heading"><span>01</span><h2>Pesquisa e organização acadêmica</h2></div>
+<div class="timeline">
+{% for e in cv.research %}<article><h3>{{ e.institution | escape }}</h3><p>{{ e.period | escape }} · {{ e.description | escape }}</p><a href="{{ e.url }}">Pesquisa →</a></article>{% endfor %}
+{% for e in cv.experience %}{% if e.id == 'exp-sec' %}<article><h3>{{ e.institution | escape }}</h3><p>{{ e.title | escape }} · {{ e.period | escape }}</p></article>{% endif %}{% endfor %}
+</div>
+<div class="section-heading"><span>02</span><h2>Cursos e atividades complementares</h2></div>
+<div class="timeline">{% for e in cv.certificates %}<article><span class="eyebrow">{{ e.type | escape }}</span><h3>{{ e.title | escape }}</h3><p>{{ e.institution | escape }}{% if e.period %} · {{ e.period | escape }}{% endif %}{% if e.hours %} · {{ e.hours }} h{% endif %}</p></article>{% endfor %}</div>
+<p><a href="/curriculo/">Currículo acadêmico e profissional</a></p>

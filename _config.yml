@@ -9,5 +9,6 @@ kramdown:
 exclude:
   - README.md
   - GUIA.md
+  - GUIA-CARREIRA.md
   - Gemfile
   - Gemfile.lock

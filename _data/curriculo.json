@@ -1,0 +1,140 @@
+{
+  "name": "Gabriel Batista de Lima Araújo",
+  "headline": "Engenharia Civil | Geotecnia, fundações e estruturas",
+  "location": "Campinas, SP · Brasil",
+  "site": "https://veddie931-hash.github.io/",
+  "lattes": "https://lattes.cnpq.br/8862434046998188",
+  "linkedin": "https://www.linkedin.com/in/gabriel-batista-de-lima-ara%C3%BAjo-8a7aa2262/",
+  "summary": "Graduando em Engenharia Civil pela Universidade Estadual de Campinas, com experiência em análise de projetos de fundações e contenções, avaliação técnica de projetos, pesquisa aplicada e desenvolvimento de ferramentas computacionais para engenharia.",
+  "education": [
+    {
+      "id": "edu-unicamp",
+      "title": "Engenharia Civil",
+      "institution": "Universidade Estadual de Campinas (UNICAMP) — FECFAU",
+      "period": "2023 – em andamento"
+    }
+  ],
+  "experience": [
+    {
+      "id": "exp-geb",
+      "title": "Estágio em Engenharia Civil",
+      "institution": "GEBASE Engenharia de Solos e Fundações",
+      "period": "2026",
+      "bullets": [
+        "Apoio à análise e compatibilização de projetos de fundações e contenções.",
+        "Interpretação de sondagens, avaliação de capacidade de carga e verificação de estaqueamentos.",
+        "Organização de combinações de esforços, apoio à avaliação técnica de projetos e aprimoramento de ferramentas de cálculo."
+      ]
+    },
+    {
+      "id": "exp-ic",
+      "title": "Bolsista de iniciação científica — PIBIC/CNPq",
+      "institution": "Universidade Estadual de Campinas",
+      "period": "set. 2025 – ago. 2026",
+      "bullets": [
+        "Pesquisa aplicada à análise espacial e à roteirização para mitigação do risco de roubo e furto de cargas em operações de última milha."
+      ]
+    },
+    {
+      "id": "exp-sec",
+      "title": "Assessor de administração e finanças",
+      "institution": "Comissão organizadora da 30ª Semana de Engenharia Civil — UNICAMP",
+      "period": "ago. 2025 – ago. 2026",
+      "bullets": []
+    }
+  ],
+  "research": [
+    {
+      "id": "research-congresso",
+      "title": "Análise espacial e roteirização para mitigação do risco de roubo de cargas em operações de última milha",
+      "institution": "XXXIV Congresso de Iniciação Científica da Unicamp",
+      "period": "21–23 out. 2026",
+      "description": "Apresentação de trabalho como autor/expositor. Pesquisa PIBIC/CNPq, orientada pelo Prof. Dr. Luciano Aparecido Barbosa.",
+      "url": "/pesquisa/"
+    }
+  ],
+  "projects": [
+    {
+      "id": "project-foundations",
+      "title": "Integração de verificações geotécnicas",
+      "description": "Estudos de capacidade de estacas, combinação de esforços, interpretação de perfis e contato de bases poligonais.",
+      "url": "/projetos/fundacoes/"
+    },
+    {
+      "id": "project-structural",
+      "title": "Análise matricial de pórticos planos",
+      "description": "Modelagem de estruturas, formulação de rigidez e controle de equilíbrio.",
+      "url": "/projetos/#estrutural"
+    },
+    {
+      "id": "project-slabs",
+      "title": "Análise e dimensionamento de lajes maciças",
+      "description": "Estudo acadêmico individual de painéis, momentos e detalhamento.",
+      "url": "/trabalhos/lajes/"
+    }
+  ],
+  "skills": [
+    "Geotecnia e engenharia de fundações",
+    "Análise estrutural e mecânica dos sólidos",
+    "AutoCAD e documentação técnica",
+    "Planilhas de cálculo e organização de dados",
+    "QGIS e análise espacial",
+    "Métodos numéricos e modelagem computacional"
+  ],
+  "certificates": [
+    {
+      "id": "C05",
+      "title": "Minicurso — Geobrugg",
+      "institution": "27ª Semana de Engenharia Civil — UNICAMP",
+      "type": "Minicurso",
+      "featured": true
+    },
+    {
+      "id": "C06",
+      "title": "Minicurso — SINAENCO",
+      "institution": "27ª Semana de Engenharia Civil — UNICAMP",
+      "type": "Minicurso",
+      "featured": true
+    },
+    {
+      "id": "C07",
+      "title": "A criatividade na concepção estrutural",
+      "institution": "55&25 FECFAU — UNICAMP",
+      "period": "31 out. 2024",
+      "type": "Palestra",
+      "featured": true
+    },
+    {
+      "id": "C08",
+      "title": "Perspectivas e caminhos para o futuro das cidades: convergências entre Arquitetura e Urbanismo e Engenharia Civil",
+      "institution": "55&25 FECFAU — UNICAMP",
+      "period": "31 out. 2024",
+      "type": "Palestra",
+      "featured": false
+    },
+    {
+      "id": "C09",
+      "title": "Madeira, o material construtivo do século XXI",
+      "institution": "55&25 FECFAU — UNICAMP",
+      "period": "31 out. 2024",
+      "type": "Palestra",
+      "featured": false
+    },
+    {
+      "id": "C03",
+      "title": "Programa de Mentoria da Unicamp — Mentorados",
+      "institution": "UNICAMP / SAE",
+      "period": "2023",
+      "hours": 40,
+      "type": "Programa acadêmico",
+      "featured": false
+    },
+    {
+      "id": "C04",
+      "title": "Palestra — BTC",
+      "institution": "27ª Semana de Engenharia Civil — UNICAMP",
+      "type": "Palestra",
+      "featured": false
+    }
+  ]
+}
