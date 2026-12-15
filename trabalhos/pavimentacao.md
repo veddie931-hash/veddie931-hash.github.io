@@ -23,6 +23,8 @@ Separar elementos de revestimento e acostamento, conferir cotas de interfaces e 
 
 Uma declividade transversal de 2% ao longo de 3,5 m gera desnível de 0,07 m. Esse valor deve ser compatível com cotas, espessura e direção de escoamento.
 
-Base de estudo: plano de ensino CV825, 2S2026, e atividades gráficas da disciplina. [FHWA — drenagem rodoviária](https://www.fhwa.dot.gov/engineering/hydraulics/highwaydrain/drainage.cfm).
+Atividade de Drenagem e Pavimentação, FECFAU/UNICAMP, 2026.
+
+**Referência complementar:** [FHWA — Highway Drainage](https://www.fhwa.dot.gov/engineering/hydraulics/highwaydrain/drainage.cfm).
 
 [Voltar aos trabalhos](/trabalhos/).

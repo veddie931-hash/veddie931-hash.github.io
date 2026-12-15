@@ -7,7 +7,7 @@ lang: pt-BR
 
 # Trabalhos acadêmicos
 
-Relatos técnicos e sínteses de projetos de graduação. Os trabalhos coletivos são identificados como tais; exemplos ilustrativos são distinguidos dos resultados recuperados de documentos.
+Projetos de graduação em estruturas, transportes e infraestrutura.
 
 <ul class="publication-list"><li><a href="/trabalhos/pontes/"><strong>Memorial de cálculo de estruturas de pontes</strong></a><small>CV817 · 2026 · Trabalho em grupo</small></li>
 <li><a href="/trabalhos/itapira/"><strong>Plano de gestão de resíduos sólidos — Itapira</strong></a><small>CV843 · 2026 · Trabalho em grupo</small></li>

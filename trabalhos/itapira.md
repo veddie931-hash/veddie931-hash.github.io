@@ -23,6 +23,8 @@ O diagnóstico utiliza fontes municipais e indicadores demográficos. As projeç
 
 Em um exemplo ilustrativo de 100 t/d, prevenção de 5 t/d deixa 95 t/d para manejo; recuperação efetiva de 20 t/d e tratamento de 15 t/d deixam 60 t/d para disposição, assumindo fluxos mutuamente exclusivos. A contabilização real exige distinguir rejeitos de processos e perdas. No trabalho, a revisão de impactos buscou manter coerência entre as estimativas, as metas e as unidades projetadas.
 
-Fonte: *Plano de Gestão de Resíduo Sólido (PGRS), Itapira – SP*, grupo 07, 2026, orientado na disciplina pela Profª. Ana Paula Bortoleto. [Lei 12.305/2010](https://www2.camara.leg.br/legin/fed/lei/2010/lei-12305-2-agosto-2010-607598-normaatualizada-pl.html).
+Trabalho desenvolvido em grupo na disciplina Sistemas de Gestão em Resíduo Sólido (CV843), FECFAU/UNICAMP, 2026, sob orientação da Profª. Ana Paula Bortoleto.
+
+**Referência:** BRASIL. [Lei nº 12.305, de 2 de agosto de 2010](https://www2.camara.leg.br/legin/fed/lei/2010/lei-12305-2-agosto-2010-607598-normaatualizada-pl.html).
 
 [Voltar aos trabalhos](/trabalhos/).

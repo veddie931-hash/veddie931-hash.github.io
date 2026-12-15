@@ -23,6 +23,6 @@ Organizar a geometria em planta, distinguir canal de acesso, bacia de evolução
 
 Uma área de 5000 m² com corte uniforme de 2 m corresponde a 10 000 m³. A estimativa real depende de batimetria, taludes e tolerâncias de dragagem. O valor não representa o volume do trabalho coletivo.
 
-Registro de estudo reconstruído; desenhos e quantitativos originais não estão reproduzidos.
+Trabalho acadêmico desenvolvido na disciplina Portos, Rios e Canais, FECFAU/UNICAMP, 2026.
 
 [Voltar aos trabalhos](/trabalhos/).

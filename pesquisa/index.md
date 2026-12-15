@@ -27,7 +27,7 @@ Em uma formulação genérica, pode-se representar a velocidade de cálculo por 
 
 ## Resultados e limites
 
-A versão final UNICAMP recuperada do relatório indica que CT_EXP20 e CT_EXP50 apresentaram respostas espaciais consistentes, enquanto CT_EXP100 produziu ganho marginal reduzido frente ao CT_EXP50. A interpretação é baseada nos cenários experimentais e não demonstra redução causal de crimes reais. A comparação de alternativas precisa manter as condições de origem/destino e separar tempo estimado, extensão e exposição.
+Os resultados dos cenários analisados indicam que CT_EXP20 e CT_EXP50 apresentaram respostas espaciais consistentes, enquanto CT_EXP100 produziu ganho marginal reduzido frente ao CT_EXP50. A interpretação é baseada nos cenários experimentais e não demonstra redução causal de crimes reais. A comparação de alternativas precisa manter as condições de origem/destino e separar tempo estimado, extensão e exposição.
 
 ## Divulgação
 
@@ -35,7 +35,7 @@ Apresentação como autor/expositor no XXXIV Congresso de Iniciação Científic
 
 ## Documentação e referências
 
-- Relatório Final de Atividades de Iniciação Científica, versão final UNICAMP, 2026.
+- ARAÚJO, G. B. L. *Análise espacial e roteirização para mitigação do risco de roubo de cargas em operações de última milha*. Relatório de iniciação científica, FECFAU/UNICAMP, 2026.
 - [QGIS](https://qgis.org/), [OpenStreetMap](https://www.openstreetmap.org/) e [Currículo Lattes](https://lattes.cnpq.br/8862434046998188).
 
-O projeto de iniciação científica ocorreu entre setembro de 2025 e agosto de 2026. Não são aqui declarados artigos publicados ou aceitos em periódicos.
+O projeto de iniciação científica ocorreu entre setembro de 2025 e agosto de 2026.

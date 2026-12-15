@@ -5,30 +5,32 @@ permalink: /
 lang: pt-BR
 ---
 
-<p class="meta">Campinas, Brasil · Universidade Estadual de Campinas</p>
+<section class="intro">
+<div class="intro-copy"><p class="overline">Engenharia Civil / UNICAMP</p><h1>Gabriel Batista<br>de Lima Araújo</h1><p class="lead">Estruturas, mecânica e métodos computacionais</p><p>Graduando em Engenharia Civil pela Universidade Estadual de Campinas. Interesse acadêmico em análise estrutural, mecânica dos sólidos, concreto armado e protendido e métodos numéricos. Experiência em projetos de fundações e contenções e em pesquisa aplicada à análise espacial e à logística.</p><p class="home-links"><a href="/curriculo/">Currículo</a> · <a href="/pesquisa/">Pesquisa</a> · <a href="/contato/">Contato</a></p></div>
+<figure class="intro-art"><img src="/assets/img/estrutura.svg" alt="Perspectiva axonométrica de estrutura reticulada"><figcaption>Estrutura reticulada · representação geométrica</figcaption></figure></section>
 
-# Gabriel Batista de Lima Araújo
+<div class="section-heading"><span>01</span><h2>Engenharia de estruturas</h2></div>
+<div class="study-grid">
+<a class="study-tile" href="/notas/#fundamentos"><span>I</span><h3>Mecânica dos sólidos</h3><p>Equilíbrio, tensões, deformações e energia.</p></a>
+<a class="study-tile" href="/notas/#analise"><span>II</span><h3>Análise estrutural</h3><p>Compatibilidade, rigidez, métodos matriciais e estabilidade.</p></a>
+<a class="study-tile" href="/notas/#materiais"><span>III</span><h3>Concreto e aço</h3><p>Comportamento resistente, protensão e instabilidade.</p></a>
+<a class="study-tile" href="/notas/#aplicacoes"><span>IV</span><h3>Pontes e fundações</h3><p>Caminho de cargas, envoltórias e capacidade de carga.</p></a></div>
 
-<p class="lead">Engenharia Civil · Estruturas e mecânica computacional</p>
+<p class="section-link"><a href="/disciplinas/">Estudos selecionados</a> · <a href="/notas/bibliografia/">Bibliografia</a></p>
 
-Sou estudante de Engenharia Civil na Unicamp. Tenho interesse especial pela mecânica das estruturas, pela análise numérica e por entender como modelos matemáticos se transformam em ferramentas de engenharia. Minha formação também inclui geotecnia, infraestrutura, pesquisa em logística e desenvolvimento computacional.
+<div class="section-heading"><span>02</span><h2>Trabalhos selecionados</h2></div>
+<div class="work-list"><article><span>2026</span><div><h3><a href="/trabalhos/pontes/">Análise de uma ponte em concreto</a></h3><p>Ações permanentes e móveis, linhas de influência e envoltórias de esforços nas longarinas.</p></div></article><article><span>2026</span><div><h3><a href="/projetos/#estrutural">Análise matricial de pórticos planos</a></h3><p>Formulação, implementação computacional e verificação de resultados.</p></div></article><article><span>2026</span><div><h3><a href="/trabalhos/itapira/">Gestão de resíduos sólidos de Itapira</a></h3><p>Diagnóstico, projeções e balanço de massas.</p></div></article></div>
 
-Organizo neste espaço minhas notas de estudo, projetos de graduação, pesquisa e experiência profissional. Quero manter um acervo que possa crescer com minha trajetória acadêmica.
+[Todos os trabalhos](/trabalhos/)
 
-<p class="home-links"><a href="/curriculo/">Currículo</a> <span>·</span> <a href="/pesquisa/">Pesquisa</a> <span>·</span> <a href="/contato/">Contato</a></p>
+<div class="section-heading"><span>03</span><h2>Pesquisa</h2></div>
 
-## Estudos e materiais
+<p class="publication-title"><a href="/pesquisa/">Análise espacial e roteirização para mitigação do risco de roubo de cargas em operações de última milha</a></p>
 
-<ul class="publication-list"><li><a href="/disciplinas/"><strong>Disciplinas e estudos da graduação</strong></a><small>82 páginas por disciplina, com conceitos, aplicações e referências.</small></li><li><a href="/notas/"><strong>Caderno de engenharia de estruturas</strong></a><small>Equilíbrio, resistência dos materiais, métodos estruturais, concreto, aço e fundações.</small></li><li><a href="/trabalhos/"><strong>Trabalhos acadêmicos</strong></a><small>Memoriais, estudos de concepção e sínteses de projetos em grupo.</small></li><li><a href="/projetos/"><strong>Projetos e métodos computacionais</strong></a><small>Modelagem estrutural, automatização de cálculos e verificações.</small></li></ul>
+PIBIC/CNPq, 2025–2026 · Orientação: Prof. Dr. Luciano Aparecido Barbosa. Apresentação no XXXIV Congresso de Iniciação Científica da Unicamp.
 
-## Pesquisa
+<div class="section-heading"><span>04</span><h2>Experiência</h2></div>
 
-**[Análise espacial e roteirização para mitigação do risco de roubo de cargas em operações de última milha](/pesquisa/)**
+GEBASE Engenharia de Solos e Fundações — estágio na área de projetos, com atividades de análise de fundações, interpretação de sondagens e desenvolvimento de ferramentas de cálculo.
 
-PIBIC/CNPq, 2025–2026. Orientação do Prof. Dr. Luciano Aparecido Barbosa. Apresentação no XXXIV Congresso de Iniciação Científica da Unicamp.
-
-## Experiência e formação
-
-Estágio na GEBASE Engenharia de Solos e Fundações, na área de projetos. Graduação em Engenharia Civil pela UNICAMP desde 2023. Participação na comissão organizadora da 30ª Semana de Engenharia Civil.
-
-[Experiência profissional e acadêmica](/curriculo/) · [Certificações](/certificacoes/) · [Áreas de atuação](/areas/).
+[Formação e experiência](/curriculo/) · [Cursos e eventos](/certificacoes/)

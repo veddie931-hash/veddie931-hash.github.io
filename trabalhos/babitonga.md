@@ -23,6 +23,6 @@ Separar trechos de acesso e trecho navegável; definir vãos preliminares e cami
 
 Uma concepção inicial não é dimensionamento executivo. É preciso investigar geotecnia, hidrodinâmica, navegação, fundações, ações, durabilidade e condicionantes ambientais. Os modelos planos servem à compreensão de esforços e às comparações preliminares.
 
-Registro de estudo reconstruído a partir das atividades de CV855; os memoriais e desenhos integrais não estão incorporados nesta página.
+Trabalho acadêmico desenvolvido na disciplina CV855, FECFAU/UNICAMP, 2026.
 
 [Voltar aos trabalhos](/trabalhos/).
