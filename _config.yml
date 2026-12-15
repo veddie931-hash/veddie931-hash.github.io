@@ -10,5 +10,8 @@ exclude:
   - README.md
   - GUIA.md
   - GUIA-CARREIRA.md
+  - GUIA-PUBLICACAO.md
   - Gemfile
   - Gemfile.lock
+  - scripts
+  - .github

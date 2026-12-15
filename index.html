@@ -1,0 +1,27 @@
+---
+layout: default
+title: "Início"
+permalink: /
+lang: pt-BR
+---
+<section class="home-intro">
+<p class="overline">Engenharia Civil · Universidade Estadual de Campinas</p>
+<h1>Gabriel Batista de Lima Araújo</h1>
+<p class="lead">Geotecnia, estruturas e métodos computacionais</p>
+<p>Graduando em Engenharia Civil pela Unicamp, com experiência em análise de projetos de fundações e contenções, modelagem estrutural e pesquisa aplicada. Interesses acadêmicos em mecânica dos solos, engenharia de estruturas, energia, matemática e física.</p>
+<div class="home-actions"><a class="btn" href="/curriculo/profissional/">Currículo profissional</a><a class="btn alt" href="/curriculo/academico/">Currículo acadêmico</a><a class="text-link" href="/pesquisa/">Pesquisa</a></div>
+</section>
+<figure class="engineering-cover"><img src="/assets/img/capa-engenharia.svg" alt="Ilustração técnica de fundações, estruturas e transmissão de energia" width="1200" height="370"></figure>
+<div class="section-heading"><span>01</span><h2>Estudos e materiais técnicos</h2></div>
+<div class="study-grid six-topics">
+{% for group in site.data.estudos %}
+<a class="study-tile" href="/notas/#{{ group.id }}"><span>{{ group.number }}</span><h3>{{ group.title | escape }}</h3><p>{{ group.description | escape }}</p><small>{{ group.entries.size }} estudos · Consultar →</small></a>
+{% endfor %}
+</div>
+<p class="section-link"><a href="/notas/">Caderno de engenharia</a> · <a href="/notas/bibliografia/">Bibliografia</a></p>
+<div class="section-heading"><span>02</span><h2>Projetos e desenvolvimentos</h2></div>
+<div class="work-list">{% for item in site.data.curriculo.projects %}<article><span>2026</span><div><h3><a href="{{ item.url }}">{{ item.title | escape }}</a></h3><p>{{ item.description | escape }}</p></div></article>{% endfor %}</div>
+<p><a href="/projetos/">Projetos</a> · <a href="/trabalhos/">Trabalhos selecionados</a></p>
+<div class="section-heading"><span>03</span><h2>Pesquisa científica</h2></div>
+{% for item in site.data.curriculo.research %}<p class="publication-title"><a href="{{ item.url }}">{{ item.title | escape }}</a></p><p>{{ item.institution | escape }} · {{ item.period | escape }}</p>{% endfor %}
+<p><a href="/certificacoes/">Formação complementar</a> · <a href="/contato/">Contato</a></p>

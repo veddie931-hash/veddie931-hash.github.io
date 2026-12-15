@@ -1,15 +1,13 @@
 {% assign cv = site.data.curriculo %}
+<nav class="cv-toolbar" aria-label="Versões do currículo"><a href="/curriculo/">Todas as versões</a><a href="/curriculo/profissional/"{% if page.compact %} aria-current="page"{% endif %}>Profissional</a><a href="/curriculo/academico/"{% unless page.compact %} aria-current="page"{% endunless %}>Acadêmico</a><button class="btn" type="button" onclick="window.print()">Salvar PDF / imprimir</button></nav>
 <article class="cv-document{% if page.compact %} cv-compact{% endif %}">
 <header class="cv-heading">
 <h1>{{ cv.name | escape }}</h1>
+<p class="cv-format">{% if page.compact %}Currículo profissional{% else %}Currículo acadêmico{% endif %}</p>
 <p class="cv-subtitle">{{ cv.headline | escape }}</p>
-<p class="cv-contact">{{ cv.location | escape }}<br><a href="{{ cv.site }}">{{ cv.site | remove: 'https://' | remove: '/' }}</a> · <a href="{{ cv.lattes }}">Lattes 8862434046998188</a> · <a href="{{ cv.linkedin }}">LinkedIn</a></p>
+<p class="cv-contact">{{ cv.location | escape }}<br><a href="{{ cv.site }}">veddie931-hash.github.io</a> · <a href="{{ cv.lattes }}">Lattes 8862434046998188</a> · <a href="{{ cv.linkedin }}">LinkedIn</a></p>
 </header>
-<div class="cv-actions actions">
-<button class="btn" type="button" onclick="window.print()">Salvar em PDF / imprimir</button>
-{% if page.compact %}<a class="btn alt" href="/curriculo/">Currículo completo</a>{% else %}<a class="btn alt" href="/curriculo/profissional/">Versão profissional resumida</a>{% endif %}
-<a class="btn alt" href="{{ cv.lattes }}">Lattes</a>
-</div>
+
 <p class="cv-summary">{{ cv.summary | escape }}</p>
 <section class="cv-section"><h2>Formação acadêmica</h2>
 {% for e in cv.education %}
