@@ -70,4 +70,4 @@ Apresentação no XXXIV Congresso de Iniciação Científica da Unicamp, outubro
 - CARDENAS, I. et al. *City logistics, urban goods distribution and last mile delivery and collection*. Competition and Regulation in Network Industries, v. 18, n. 1–2, p. 22–43, 2017.
 - QUEIROZ, M. P.; SILVA, F. G. F.; ARAUJO, C. E. F. Análise espacial exploratória de roubos de cargas em rodovias federais no Estado de Minas Gerais. Revista Brasileira de Risco e Seguro, v. 4, n. 8, p. 129–144, 2008.
 
-[QGIS](https://qgis.org/) · [OpenStreetMap](https://www.openstreetmap.org/) · [Currículo Lattes](https://lattes.cnpq.br/8862434046998188).
+[QGIS](https://qgis.org/) · [OpenStreetMap](https://www.openstreetmap.org/) · [Currículo Lattes]({{ site.data.curriculo.lattes | escape }}).

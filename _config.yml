@@ -15,3 +15,5 @@ exclude:
   - Gemfile.lock
   - scripts
   - .github
+
+ga4_id: ""
