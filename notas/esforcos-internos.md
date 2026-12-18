@@ -1,6 +1,6 @@
 ---
 layout: default
-title: Esforços internos: N, V e M
+title: "Esforços internos: N, V e M"
 permalink: /notas/esforcos-internos/
 lang: pt-BR
 note: true
