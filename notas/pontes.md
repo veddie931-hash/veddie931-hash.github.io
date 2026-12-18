@@ -1,6 +1,6 @@
 ---
 layout: default
-title: Pontes: caminho de cargas e envoltórias
+title: "Pontes: caminho de cargas e envoltórias"
 permalink: /notas/pontes/
 lang: pt-BR
 note: true

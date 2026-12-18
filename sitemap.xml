@@ -1,16 +1,13 @@
+---
+layout: null
+permalink: /sitemap.xml
+---
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://veddie931-hash.github.io/</loc></url>
-  <url><loc>https://veddie931-hash.github.io/notas/</loc></url>
-  <url><loc>https://veddie931-hash.github.io/projetos/</loc></url>
-  <url><loc>https://veddie931-hash.github.io/pesquisa/</loc></url>
-  <url><loc>https://veddie931-hash.github.io/certificacoes/</loc></url>
-  <url><loc>https://veddie931-hash.github.io/curriculo/</loc></url>
-  <url><loc>https://veddie931-hash.github.io/contato/</loc></url>
-  <url><loc>https://veddie931-hash.github.io/disciplinas/</loc></url>
-  <url><loc>https://veddie931-hash.github.io/trabalhos/</loc></url>
-  <url><loc>https://veddie931-hash.github.io/notas/bibliografia/</loc></url>
-  <url><loc>https://veddie931-hash.github.io/curriculo/profissional/</loc></url>
-  <url><loc>https://veddie931-hash.github.io/curriculo/academico/</loc></url>
-  <url><loc>https://veddie931-hash.github.io/en/</loc></url>
+{% assign pages = site.pages | sort: 'url' %}
+{% for item in pages %}
+  {% if item.layout == 'default' and item.sitemap != false and item.noindex != true and item.url != '/404.html' and item.url != '/404/' %}
+  <url><loc>{{ item.url | absolute_url | xml_escape }}</loc></url>
+  {% endif %}
+{% endfor %}
 </urlset>

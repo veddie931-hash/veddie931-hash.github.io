@@ -1,6 +1,6 @@
 ---
 layout: default
-title: Estruturas metálicas: instabilidade e flambagem
+title: "Estruturas metálicas: instabilidade e flambagem"
 permalink: /notas/estruturas-metalicas/
 lang: pt-BR
 note: true

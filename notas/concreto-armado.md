@@ -1,6 +1,6 @@
 ---
 layout: default
-title: Concreto armado: flexão e equilíbrio de seção
+title: "Concreto armado: flexão e equilíbrio de seção"
 permalink: /notas/concreto-armado/
 lang: pt-BR
 note: true

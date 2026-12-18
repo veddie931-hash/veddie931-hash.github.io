@@ -13,7 +13,7 @@ lang: en
 
 Civil Engineering undergraduate at the University of Campinas (UNICAMP), with experience in geotechnical and foundation engineering projects, undergraduate research and the development of computational tools for engineering.
 
-<div class="actions"><a class="btn" href="https://www.linkedin.com/in/gabriel-batista-de-lima-ara%C3%BAjo-8a7aa2262/">LinkedIn ↗</a><a class="btn alt" href="{{ '/' | relative_url }}">Português →</a></div>
+<div class="actions"><a class="btn" href="{{ site.data.curriculo.linkedin | escape }}">LinkedIn ↗</a><a class="btn alt" href="{{ '/' | relative_url }}">Português →</a></div>
 
 ## Education
 
@@ -45,8 +45,8 @@ See the [full list of certificates (Portuguese)](/certificacoes/).
 
 ## Academic and professional profiles
 
-- [Lattes CV — CNPq](https://lattes.cnpq.br/8862434046998188)
-- [LinkedIn](https://www.linkedin.com/in/gabriel-batista-de-lima-ara%C3%BAjo-8a7aa2262/)
+- [Lattes CV — CNPq]({{ site.data.curriculo.lattes | escape }})
+- [LinkedIn]({{ site.data.curriculo.linkedin | escape }})
 - [GitHub](https://github.com/veddie931-hash)
 
 ## Selected studies (Portuguese)

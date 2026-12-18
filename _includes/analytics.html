@@ -1,0 +1,53 @@
+{% assign english = false %}{% if page.lang == 'en' %}{% assign english = true %}{% endif %}
+<details id="analytics-options">
+  <summary>{% if english %}Privacy{% else %}Privacidade{% endif %}</summary>
+  <p>{% if english %}Allow Google Analytics cookies to measure visits and clicks on external links? You can change your choice here at any time.{% else %}Permitir cookies do Google Analytics para medir visitas e cliques em links externos? Você pode mudar sua escolha aqui a qualquer momento.{% endif %}</p>
+  <button type="button" data-choice="yes">{% if english %}Allow{% else %}Permitir{% endif %}</button>
+  <button type="button" data-choice="no">{% if english %}Decline{% else %}Recusar{% endif %}</button>
+</details>
+<script>
+(() => {
+  const id = {{ site.ga4_id | jsonify }};
+  if (!/^G-[A-Z0-9]+$/.test(id)) return;
+  const box = document.getElementById('analytics-options');
+  const key = 'tekhne-analytics-v1';
+  let choice;
+  try { choice = localStorage.getItem(key); } catch {}
+  function start() {
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){ window.dataLayer.push(arguments); }
+    gtag('js', new Date());
+    gtag('config', id, {allow_google_signals:false, allow_ad_personalization_signals:false,
+      page_location:location.origin + location.pathname});
+    const tag = document.createElement('script');
+    tag.async = true;
+    tag.src = 'https://www.googletagmanager.com/gtag/js?id=' + id;
+    document.head.appendChild(tag);
+  }
+  function display() {
+    box.open = !choice;
+    for (const button of box.querySelectorAll('button')) {
+      button.disabled = button.dataset.choice === choice;
+    }
+  }
+  box.addEventListener('click', event => {
+    const next = event.target.dataset.choice;
+    if (!next || next === choice) return;
+    try { localStorage.setItem(key, next); } catch {}
+    choice = next;
+    display();
+    if (next === 'yes') start();
+    else {
+      window['ga-disable-' + id] = true;
+      for (const name of ['_ga', '_ga_' + id.slice(2)]) {
+        for (const scope of ['', '; Domain=' + location.hostname]) {
+          document.cookie = name + '=; Max-Age=0; Path=/' + scope;
+        }
+      }
+      location.reload();
+    }
+  });
+  display();
+  if (choice === 'yes') start();
+})();
+</script>

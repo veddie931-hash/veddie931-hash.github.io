@@ -1,6 +1,6 @@
 ---
 layout: default
-title: Fundações profundas: esforços e capacidade de carga
+title: "Fundações profundas: esforços e capacidade de carga"
 permalink: /notas/fundacoes/
 lang: pt-BR
 note: true

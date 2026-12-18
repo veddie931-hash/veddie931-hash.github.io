@@ -1,6 +1,6 @@
 ---
 layout: default
-title: Concreto protendido: força, excentricidade e tensões
+title: "Concreto protendido: força, excentricidade e tensões"
 permalink: /notas/concreto-protendido/
 lang: pt-BR
 note: true
